@@ -1,34 +1,12 @@
 #Project proposal
-  
-
-
-
-
-                                                  Project Title
-
-                                                SURVEILLANCE ROBOT
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- CONTENTS: 
-   1. Background
-   2. Problem statement
-   3. Project objectives
-   4. Desired impact and outcome of the project
-   5. Risk management plan
-   6. Project key stakeholders
-   7. Project work plan
+  ##CONTENTS:
+   ###Background
+   ###Problem statement
+   ###Project objectives
+   ###Desired impact and outcome of the project
+   ###Risk management plan
+   ###Project key stakeholders\
+   ###Project work plan
 
 
 
