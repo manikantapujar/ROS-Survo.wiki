@@ -72,9 +72,10 @@ Karthik S  - Spokesperson
 Pooja Bhat – HR Management
 Manikanta & Nandakumari – Chief Engineers
 
-PROJECT WORK PLAN
+##PROJECT WORK PLAN
 
-PHASES OF THE PROJECT 
+##PHASES OF THE PROJECT
+
 ACTIVITIES
 OUTPUT / TARGET
 Phase 1: 
