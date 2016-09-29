@@ -82,7 +82,7 @@ Manikanta & Nandakumari – Chief Engineers
 ###[Product platform and architecture]
 ###[Assessment of new technologies](https://github.com/pujarmani/Surveillance-Robot/wiki/Assessment-of-new-technologies)
 ###[Identification of production constraints]
-###[Setting supply chain constraints]
+###[Setting supply chain constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Supply-chain-management)
 
 
 ##Phase 2:Concept development 
