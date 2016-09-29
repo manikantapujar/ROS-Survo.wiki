@@ -76,13 +76,13 @@ Manikanta & Nandakumari – Chief Engineers
 
 #PHASES OF THE PROJECT
 ##Phase 1:Planning
-###Mission statements
-###Articulation of market opportunity
-###Define market segments
-###Product platform and architecture
-###Assessment of new technologies
-###Identification of production constraints
-###Setting supply chain constraints
+###[Mission statement](https://github.com/pujarmani/Surveillance-Robot/wiki/mission-statement)
+###[Articulation of market opportunity]
+###[Define market segments]
+###[Product platform and architecture]
+###[Assessment of new technologies]
+###[Identification of production constraints]
+###[Setting supply chain constraints]
 
 
 ##Phase 2:Concept development 
