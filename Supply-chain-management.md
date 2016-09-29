@@ -2,8 +2,8 @@
 Supply chain management is the vital part of theory of constraints (TOC), which can be divided into two major parts:
 Upstream
 Downstream 
-It gives the skeleton of the flow of raw materials to the producer from supplier to semi finished/finished product to the client in its domain. It is very necessary to maintain this chain to maintain the market of the product.
 
+It gives the skeleton of the flow of raw materials to the producer from supplier to semi finished/finished product to the client in its domain. It is very necessary to maintain this chain to maintain the market of the product.
 There are three kinds of flows in a supply chain: material, information, finance.
 
 ##Upstream:
