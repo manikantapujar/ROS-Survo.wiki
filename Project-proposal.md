@@ -80,7 +80,7 @@ Manikanta & Nandakumari – Chief Engineers
 ###[Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
 ###[Define market segments]
 ###[Product platform and architecture]
-###[Assessment of new technologies]
+###[Assessment of new technologies]()
 ###[Identification of production constraints]
 ###[Setting supply chain constraints]
 
