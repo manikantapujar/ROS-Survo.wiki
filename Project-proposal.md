@@ -77,7 +77,7 @@ Manikanta & Nandakumari – Chief Engineers
 #PHASES OF THE PROJECT
 ##Phase 1:Planning
 ###[Mission statement](https://github.com/pujarmani/Surveillance-Robot/wiki/Mission-statement)
-###[Articulation of market opportunity]
+###[Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
 ###[Define market segments]
 ###[Product platform and architecture]
 ###[Assessment of new technologies]
