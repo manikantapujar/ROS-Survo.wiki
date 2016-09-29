@@ -122,4 +122,4 @@ Manikanta & Nandakumari – Chief Engineers
 ###Define quality assurance processes
 ###Begin procurement of tooling
 
-
+[Mission statement]()
