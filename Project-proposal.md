@@ -74,18 +74,15 @@ Manikanta & Nandakumari – Chief Engineers
 
 ##PROJECT WORK PLAN
 
-##PHASES OF THE PROJECT
-....ACTIVITIES....OUTPUT/TARGET...
-
-#Phase 1:
-##Planning
-##Mission statements
-##Articulation of market opportunity
-##Define market segments
-##Product platform and architecture
-##Assessment of new technologies
-##Identification of production constraints
-##Setting supply chain constraints
+#PHASES OF THE PROJECT
+##Phase 1:   ****Planning
+###Mission statements
+###Articulation of market opportunity
+###Define market segments
+###Product platform and architecture
+###Assessment of new technologies
+###Identification of production constraints
+###Setting supply chain constraints
 
 
 Phase 2:
