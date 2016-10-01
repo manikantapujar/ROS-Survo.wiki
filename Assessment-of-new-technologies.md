@@ -10,3 +10,5 @@ NASA’s latest martian robot, the Curiosity rover, part of the Mars Science Lab
 
 ##Rocker-bogie mechanism:
 The rocker-bogie design has no springs or stub axles for each wheel, allowing the rover to climb over obstacles, such as rocks, that are up to twice the wheel's diameter in size while keeping all six wheels on the ground. As with any suspension system, the tilt stability is limited by the height of the centre of gravity. Systems using springs tend to tip more easily as the loaded side yields. Based on the centre of mass, the Curiosity rover of the Mars Science Laboratory mission can withstand a tilt of at least 45 degrees in any direction without overturning, but automatic sensors limit the rover from exceeding 30-degree tilts.[5] The system is designed to be used at slow speed of around 10 centimetres per second (3.9 in/s) so as to minimize dynamic shocks and consequential damage to the vehicle when surmounting sizable obstacles.
+
+[Next>>Identification of production constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Identification-of-production-constraints)
