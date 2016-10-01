@@ -78,10 +78,10 @@ Manikanta & Nandakumari – Chief Engineers
 ##Phase 1:Planning
 ###[Mission statement](https://github.com/pujarmani/Surveillance-Robot/wiki/Mission-statement)
 ###[Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
-###[Define market segments]
-###[Product platform and architecture]
+###[Define market segments](https://github.com/pujarmani/Surveillance-Robot/wiki/Define-market-segments)
+###[Product platform and architecture](https://github.com/pujarmani/Surveillance-Robot/wiki/Product-platform-and-architecture)
 ###[Assessment of new technologies](https://github.com/pujarmani/Surveillance-Robot/wiki/Assessment-of-new-technologies)
-###[Identification of production constraints]
+###[Identification of production constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Identification-of-production-constraints)
 ###[Setting supply chain constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Supply-chain-management)
 
 
