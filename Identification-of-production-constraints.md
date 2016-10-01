@@ -1,1 +1,1 @@
-[Next>>]()
+[Next>>Setting supply chain management](https://github.com/pujarmani/Surveillance-Robot/wiki/Supply-chain-management)
