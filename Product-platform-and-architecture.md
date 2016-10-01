@@ -1,1 +1,1 @@
-[Next]
+[Next>>Assessment of new technologies](https://github.com/pujarmani/Surveillance-Robot/wiki/Assessment-of-new-technologies)
