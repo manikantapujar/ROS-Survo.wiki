@@ -48,3 +48,6 @@ All the processes, equipments and implementations should be as per the standard 
 
 ###Cooperation:
 Team should work in co operation throughout to bring up a successful product.
+
+
+[Next>>Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
