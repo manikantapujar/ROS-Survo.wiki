@@ -1,13 +1,13 @@
 #Project proposal
 
 ##CONTENTS:
-###Background
-###Problem statement
-###Project objectives
-###Desired impact and outcome of the project
-###Risk management plan
-###Project key stakeholders
-###Project work plan
+Background
+Problem statement
+Project objectives
+Desired impact and outcome of the project
+Risk management plan
+Project key stakeholders
+Project work plan
 
 
 
