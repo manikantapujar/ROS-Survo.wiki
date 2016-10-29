@@ -2,45 +2,18 @@
 
 ##CONTENTS:
 Background
+
 Problem statement
+
 Project objectives
+
 Desired impact and outcome of the project
+
 Risk management plan
+
 Project key stakeholders
+
 Project work plan
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -58,7 +31,7 @@ It should be autonomous and hence be able to travel in the given field by mappin
 It should provide the visual data of the environment continuously and one should be able to access the data with minimum possible delay.
 
 ###DESIRED IMPACT AND OUTCOME OF THE PROJECT
- The project provides an extendable platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
+ The project provides an extend-able platform which is developed with various features as per the objectives and further it can be developed for any specific applications. 
 Since the surveillance robot is extensively used in the tactic fields, it positively affects areas of defense and security. This acts as a vigilance device that monitors the behavior of the surroundings.
 
 ###RISK MANAGEMENT PLAN
