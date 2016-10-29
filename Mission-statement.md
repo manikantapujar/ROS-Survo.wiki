@@ -1,4 +1,4 @@
-###Mission Statement:
+##Mission Statement:
 
 The mission of our team is to establish an autonomous robotic system platform for the purpose of outdoor surveillance.
 
