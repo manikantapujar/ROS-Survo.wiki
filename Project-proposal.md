@@ -111,7 +111,7 @@ Perform make-by analysis
 
 Define final assembly scheme
 
-Phase 4:Detailed design
+##Phase 4:Detailed design
 
 Develop marketing plan
 
