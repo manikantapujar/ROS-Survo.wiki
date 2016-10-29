@@ -2,20 +2,20 @@
 
 ###Possible customers divided into segments.
 
-Farmers- Detect any intruder who tries to steals the crops or destroy the production
+####Farmers- Detect any intruder who tries to steals the crops or destroy the production
 
-Industrialist - See that if any person enters the restricted area or dangerous environment.
+####Industrialist - See that if any person enters the restricted area or dangerous environment.
 
-Defense - Monitor if any intruder or unauthorized person enters the restricted area
+####Defense - Monitor if any intruder or unauthorized person enters the restricted area
 
-Prison cell - If any accused person tries to escape from the prison, it can notify the cops about it.
+####Prison cell - If any accused person tries to escape from the prison, it can notify the cops about it.
 
-Bank – Notify the cops or bank supervisors if any intruder breaks the bank during non-working time.
+####Bank – Notify the cops or bank supervisors if any intruder breaks the bank during non-working time.
 
-Natural calamities – Record the video where hazardous calamities occur and human intervention cannot be done. 
+####Natural calamities – Record the video where hazardous calamities occur and human intervention cannot be done. 
 
 
-###Describe your target audience:
+###Target audience:
 Farmers -  
               A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)    
               B] Job title – Farmer
