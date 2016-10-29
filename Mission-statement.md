@@ -1,4 +1,7 @@
-###Mission Statement:The mission of our team is to establish an autonomous robotic system platform for the purpose of outdoor surveillance.
+###Mission Statement:
+
+The mission of our team is to establish an autonomous robotic system platform for the purpose of outdoor surveillance.
+
 #Mission details:
 ##Part 1: The Project
 
