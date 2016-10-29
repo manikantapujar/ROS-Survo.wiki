@@ -18,12 +18,14 @@ Natural calamities – Record the video where hazardous calamities occur and hum
 ###Target audience:
 
 Farmers -  
+
   A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)    
   B] Job title – Farmer
   C] Size of business – It can be huge, if farmer can afford it.
   D] Geographic location- All over the world 
 
 Industrialist –
+
   A] Business – Production (To see that if any person enters the restricted area or dangerous environment.)
   B] Job title – Industrialist
   C] Size of business – Large
