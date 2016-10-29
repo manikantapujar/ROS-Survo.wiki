@@ -8,10 +8,11 @@ Market segmentation helps the organizations to target the right product to the r
 >Segmentation helps the organizations to know and understand their customers better. Organizations can now reach a wider audience and promote their products more effectively. It helps the organizations to concentrate their hard work on the target audience and get suitable results.
 
 
-Step 2: Identify the segment (Customer segmentation):
-Surveillance robot user's: Power plants , Harbors , Construction Sites , Chemical building , Airport , parking,  farmers , Industrialist , Defense , Prison cell , Bank , Hazardous environment.
-1] Geographic segmentation:
-Power plants: China, Japan
+##Identifying the segment (Customer segmentation):
+
+>Surveillance robot user's: Power plants , Harbors , Construction Sites , Chemical building , Airport , parking,  farmers , Industrialist , Defense , Prison cell , Bank , Hazardous environment.
+###1] Geographic segmentation:
+>Power plants: China, Japan
 Harbors: Africa, North America
 Construction Sites:  India, UAE, China
 Chemical Building: USA, Germany, China, France
@@ -24,7 +25,7 @@ Prison cell: Gulf countries, England
 
 
 
-2] Behavioral segmentation: 
+###2] Behavioral segmentation: 
 Rate of usage -    
 More: Defense, Prison cell, Industrialist
 Moderate: Airport, Power plant, Chemical building
@@ -32,7 +33,7 @@ Less: Harbors, Farmers, Construction Sites.
 Readiness to purchase -Defense, Prison cell, Power plant, Industrialist
 
 
-3] Psychographic segmentation:
+###3] Psychographic segmentation:
 Lifestyles and attitude of the customer:  Cost, safety, ergonomics, maintenance.
 
 
