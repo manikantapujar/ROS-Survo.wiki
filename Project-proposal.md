@@ -39,7 +39,7 @@ Since the system demands high input power, the selection of the power source, po
 As it should be built for outdoor environment and all terrain application, the mechanism should be tough and adaptable to critical environmental condition. 
 In order to overcome such issues, proper calculations should be made to have pre knowledge about the center of gravity, possible angle of inclination etc while choosing the suitable design. Also, it should be tested for its performance in various conditions repeatedly to avoid any further problems.
 
-PROJECT KEY STAKEHOLDERS
+###PROJECT KEY STAKEHOLDERS
 
 Sushma D.G  -Team Leader
 
@@ -51,8 +51,8 @@ Manikanta & Nandakumari – Chief Engineers
 
 ##PROJECT WORK PLAN
 
-#PHASES OF THE PROJECT
 ##Phase 1:Planning
+
 Mission statement
 
 Articulation of market opportunity
