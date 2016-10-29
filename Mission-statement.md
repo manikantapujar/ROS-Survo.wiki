@@ -3,7 +3,7 @@
 The mission of our team is to establish an autonomous robotic system platform for the purpose of outdoor surveillance.
 
 #Mission details:
-##Part 1: The Project
+##1. The Project
 
 ###Project Purpose: 
 Surveillance is the most required infrastructure in various fields such as, power plants, defence, industrial complexes, construction sites, hazardous environments and many more. Hence, robotics has its scope in the field to monitor the large areas efficiently, autonomously. The purpose of the project is to serve such areas by sending continuous visual data to the supervisor and assist in intruder detection.
@@ -19,7 +19,7 @@ The primary deliverable is the working prototype of an autonomous surveillance r
 We see the world were robots are the integrated part of everyday life.
 
 
-##Part 2: The Team
+##2. The Team
 
 ###Key stakeholders
 Sushma D.G-Team Leader
@@ -33,7 +33,7 @@ Every team member’s opinion should be respected by the other members.
 Every member should take the responsibility for every success and failure of the team.
 All work should be distributed equally and it is the responsibility of each member to provide justice to his/her part of work.
 
-##Part 3: Mission
+##3. Mission
 
 
 ###Planned results:
@@ -53,4 +53,3 @@ All the processes, equipments and implementations should be as per the standard 
 Team should work in co operation throughout to bring up a successful product.
 
 
-[Next>>Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
