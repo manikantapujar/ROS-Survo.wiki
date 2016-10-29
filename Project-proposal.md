@@ -40,9 +40,13 @@ As it should be built for outdoor environment and all terrain application, the m
 In order to overcome such issues, proper calculations should be made to have pre knowledge about the center of gravity, possible angle of inclination etc while choosing the suitable design. Also, it should be tested for its performance in various conditions repeatedly to avoid any further problems.
 
 PROJECT KEY STAKEHOLDERS
+
 Sushma D.G  -Team Leader
+
 Karthik S  - Spokesperson
+
 Pooja Bhat – HR Management
+
 Manikanta & Nandakumari – Chief Engineers
 
 ##PROJECT WORK PLAN
