@@ -2,7 +2,7 @@
 
 The mission of our team is to establish an autonomous robotic system platform for the purpose of outdoor surveillance.
 
-#Mission details:
+##Mission details:
 ##1. The Project
 
 ###Project Purpose: 
