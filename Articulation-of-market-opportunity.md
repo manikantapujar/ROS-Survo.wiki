@@ -17,47 +17,65 @@ Natural calamities – Record the video where hazardous calamities occur and hum
 
 ###Target audience:
 
-Farmers -  
+####Farmers -  
 
-  A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)    
+  A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)   
+ 
   B] Job title – Farmer
+
   C] Size of business – It can be huge, if farmer can afford it.
+
   D] Geographic location- All over the world 
 
-Industrialist –
+####Industrialist –
 
   A] Business – Production (To see that if any person enters the restricted area or dangerous environment.)
+
   B] Job title – Industrialist
+
   C] Size of business – Large
+
   D] Geographic location- All over the world 
 
 
-Defense –
+####Defense –
 
   A] Business – Security (Monitor if any intruder or unauthorized person enters the restricted area)
+
   B] Job title – Surveillance
+
   C] Size of business – Large.
+
   D] Geographic location- All over the world 
 
-Prison cell- 
+####Prison cell- 
 
   A] Business – Safety (If any accused person tries to escape from the prison , it can notify the cops about it.)
+
   B] Job title –Cops
+
   C] Size of business – Moderate.
+
   D] Geographic location- Pakistan, Afghanistan. 
 
-Bank –  
+####Bank –  
 
   A] Business – Banker (To notify the cops or Bank supervisors if any intruder breaks the bank during non-working time.)
+
   B] Job title – Surveillance
+
   C] Size of business – Large
+
   D] Geographic location- Brazil, Iraq
 
-Natural calamities –
+####Natural calamities –
 
   A] Business – (Record the video where hazardous calamities occur and human intervention cannot be done.)
+
   B] Job title – service 
+
   C] Size of business – Moderate
+
   D] Geographic location- Japan, Mexico, Ethiopia
 
 
