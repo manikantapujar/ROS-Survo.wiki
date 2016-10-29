@@ -90,13 +90,21 @@ Assessment of production feasibility
 
 
 ##Phase 3:System level design
+
 Develop plans for production options and extended
+
 Product family if required
+
 Generate alternative product architectures
+
 Define major subsystems and interfaces
+
 Refine industrial design
+
 Identify suppliers for key components
+
 Perform make-by analysis
+
 Define final assembly scheme
 
 Phase 4:Detailed design
