@@ -11,7 +11,9 @@ Market segmentation helps the organizations to target the right product to the r
 ##Identifying the segment (Customer segmentation):
 
 >Surveillance robot user's: Power plants , Harbors , Construction Sites , Chemical building , Airport , parking,  farmers , Industrialist , Defense , Prison cell , Bank , Hazardous environment.
+
 ###1] Geographic segmentation:
+
 >Power plants: China, Japan
 
 >Harbors: Africa, North America
