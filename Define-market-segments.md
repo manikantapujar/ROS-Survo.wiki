@@ -14,35 +14,35 @@ Market segmentation helps the organizations to target the right product to the r
 ###1] Geographic segmentation:
 >Power plants: China, Japan
 
-Harbors: Africa, North America
+>Harbors: Africa, North America
 
-Construction Sites:  India, UAE, China
+>Construction Sites:  India, UAE, China
 
-Chemical Building: USA, Germany, China, France
+>Chemical Building: USA, Germany, China, France
 
-Airport: Singapore, UAE, US
+>Airport: Singapore, UAE, US
 
-Farmers: India, China, US
+>Farmers: India, China, US
 
-Industrialist: US, Japan, China, Germany
+>Industrialist: US, Japan, China, Germany
 
-Defense: India, US, Germany, China, Japan, Gulf countries
+>Defense: India, US, Germany, China, Japan, Gulf countries
 
-Prison cell: Gulf countries, England
+>Prison cell: Gulf countries, England
 
 
 
 
 ###2] Behavioral segmentation: 
->Rate of usage -
+>###Rate of usage -
     
-More: Defense, Prison cell, Industrialist
+>More: Defense, Prison cell, Industrialist
 
-Moderate: Airport, Power plant, Chemical building
+>Moderate: Airport, Power plant, Chemical building
 
-Less: Harbors, Farmers, Construction Sites.   
+>Less: Harbors, Farmers, Construction Sites.   
 
-Readiness to purchase -Defense, Prison cell, Power plant, Industrialist
+>Readiness to purchase -Defense, Prison cell, Power plant, Industrialist
 
 
 ###3] Psycho-graphic segmentation:
