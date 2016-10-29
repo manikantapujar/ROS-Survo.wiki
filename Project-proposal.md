@@ -49,50 +49,76 @@ Manikanta & Nandakumari – Chief Engineers
 
 #PHASES OF THE PROJECT
 ##Phase 1:Planning
-###[Mission statement](https://github.com/pujarmani/Surveillance-Robot/wiki/Mission-statement)
-###[Articulation of market opportunity](https://github.com/pujarmani/Surveillance-Robot/wiki/Articulation-of-market-opportunity)
-###[Define market segments](https://github.com/pujarmani/Surveillance-Robot/wiki/Define-market-segments)
-###[Product platform and architecture](https://github.com/pujarmani/Surveillance-Robot/wiki/Product-platform-and-architecture)
-###[Assessment of new technologies](https://github.com/pujarmani/Surveillance-Robot/wiki/Assessment-of-new-technologies)
-###[Identification of production constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Identification-of-production-constraints)
-###[Setting supply chain constraints](https://github.com/pujarmani/Surveillance-Robot/wiki/Supply-chain-management)
+Mission statement
+
+Articulation of market opportunity
+
+Define market segments
+
+Product platform and architecture
+
+Assessment of new technologies
+
+Identification of production constraints
+
+Setting supply chain constraints
 
 
 ##Phase 2:Concept development 
-###List of customer needs
-###Identification of lead users
-###Identification of competitive products
-###Target specifications
-###Investigation of feasibility of product concepts
-###Development of industrial design concepts
-###Build and test experimental prototypes
-###Setting up final specifications
-###Estimation of manufacturing costs
-###Assessment of production feasibility
+
+List of customer needs
+
+Identification of lead users
+
+Identification of competitive products
+
+Target specifications
+
+Investigation of feasibility of product concepts
+
+Development of industrial design concepts
+
+Build and test experimental prototypes
+
+Setting up final specifications
+
+Estimation of manufacturing costs
+
+Assessment of production feasibility
 
 
 
 
 ##Phase 3:System level design
-###Develop plans for production options and extended
-###Product family if required
-###Generate alternative product architectures
-###Define major subsystems and interfaces
-###Refine industrial design
-###Identify suppliers for key components
-###Perform make-by analysis
-###Define final assembly scheme
+Develop plans for production options and extended
+Product family if required
+Generate alternative product architectures
+Define major subsystems and interfaces
+Refine industrial design
+Identify suppliers for key components
+Perform make-by analysis
+Define final assembly scheme
 
-##Phase 4:Detailed design
-###Develop marketing plan
-###Design for X
-###Define part geometry
-###Choose materials
-###Assign tolerances
-###Complete industrial design control documentation
-###Define piece production processes 
-###Design tooling
-###Define quality assurance processes
-###Begin procurement of tooling
+Phase 4:Detailed design
 
-[Mission statement](https://github.com/pujarmani/Surveillance-Robot/wiki/mission-statement)
+Develop marketing plan
+
+Design for X
+
+Define part geometry
+
+Choose materials
+
+Assign tolerances
+
+Complete industrial design control documentation
+
+Define piece production processes 
+
+Design tooling
+
+Define quality assurance processes
+
+Begin procurement of tooling
+
+
