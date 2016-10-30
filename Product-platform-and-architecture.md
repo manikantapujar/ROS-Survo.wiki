@@ -81,4 +81,7 @@ Market analysis is important to know the availability of the required product, c
 
 >-The chief engineers should undertake technical tasks and complete it as per the plans.
 
+##Product Architecture
+
+![product architecture](https://cloud.githubusercontent.com/assets/22175791/19837183/5db5a752-9eda-11e6-80da-d5f0bb3d5e00.png)
 
