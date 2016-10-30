@@ -2,8 +2,8 @@
 
 ###Possible customers divided into segments.
 
-Farmers- 
-    Detect any intruder who tries to steals the crops or destroy the production
+>Farmers- 
+ Detect any intruder who tries to steals the crops or destroy the production
 
 Industrialist -
  See that if any person enters the restricted area or dangerous environment.
