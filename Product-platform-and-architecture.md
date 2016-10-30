@@ -64,14 +64,14 @@ that can work efficiently in such conditions. Four wheel drives can be implement
 
 
 
->###Knowledge:
+##Knowledge:
 
 >One should have hands on experience with software used in the project implementation.
 Calculations required to build the mechanical body has to be studied thoroughly to avoid any design failure.
 Market analysis is important to know the availability of the required product, cost estimation, component specifications etc.It is necessary to know the technical details and specifications of the components used.
 
 
->###People and relationships: 
+##People and relationships: 
 
 >-The team leader should plan the schedule and act on it and get continuous updates from the team to confirm the tasks are completed as per the schedule.
 
