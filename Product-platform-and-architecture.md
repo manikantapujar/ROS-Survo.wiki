@@ -44,7 +44,8 @@
 
 >###Body design 
 
-             >The product has to be designed for all terrain applications and hence it needs a tough     and suitable design that can work efficiently in such conditions. Four wheel drives can be implemented with suitable wheels and motors.
+ >The product has to be designed for all terrain applications and hence it needs a tough and suitable design 
+that can work efficiently in such conditions. Four wheel drives can be implemented with suitable wheels and motors.
 
 
 
