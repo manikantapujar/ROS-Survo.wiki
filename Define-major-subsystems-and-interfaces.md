@@ -100,13 +100,16 @@ if it visits the familiar environment.
 
      >The microprocessor is connected to various input and output devices. The range sensor is 
 connected to the processor in order to set the boundary in the given field and plan the path.
+
  
     >Once the robot scans its surrounding area to navigate, the position of the robot has to be updated,
  which is carried on by the encoders connected to the motors. The motors are driven by the motor drivers
  which are connected to the micro-controller. 
 
+
     >The camera is connected to the processor and the visual data collected is transmitted to the 
 receiver on master computer by the transmitter.
+
 
 
 
