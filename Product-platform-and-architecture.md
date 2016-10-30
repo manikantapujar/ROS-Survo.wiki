@@ -10,7 +10,8 @@
 
 >4. People and relationships
 
-      >As we have planned to design a surveillance robot that monitors the given surrounding and detects unusual activity, mere description about the problem and the solution is not sufficient. The project has to be planned and platform has to be built, resolving all major factors that are finally integrated systematically to form a successful product. Hence, it is sorted as follows: 
+ >As we have planned to design a surveillance robot that monitors the given surrounding and detects unusual activity, mere
+ description about the problem and the solution is not sufficient. The project has to be planned and platform has to be built, resolving all major factors that are finally integrated systematically to form a successful product. Hence, it is sorted as follows: 
 
 ##Components: 
 
