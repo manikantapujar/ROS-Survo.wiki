@@ -1,1 +1,5 @@
-[Next>>Setting supply chain management](https://github.com/pujarmani/Surveillance-Robot/wiki/Supply-chain-management)
+>1. Wheels: All terrain wheels
+>2.Chassis: Foam or Steel material
+>3.Motors: Brush-less motors
+>4.Processor: Microprocessor
+>5.Covering: Plastic/ metal plate
