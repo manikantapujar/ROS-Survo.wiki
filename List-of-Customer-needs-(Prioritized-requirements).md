@@ -1,0 +1,1 @@
+|SL.NO. |Domain |Customer needs |Demand/wish
