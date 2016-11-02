@@ -15,4 +15,17 @@
 |12.|Ergonomics|Easy to operate.|W|
 |13.|Operation|It should be able to capture the video continuously (both during night and day).|D|
 |14.|Quality|Should be reliable.|D|
-
+|15.|Geometry|It should further implemented or extendable for design or application point of view.|D|
+|16.|Assembly|The robot should withstand the environmental changes.|D|
+|17.|Assembly|Easy to assemble & disassemble.|D|
+|18.|Forces|It must be robust.|D|
+|19.|Energy|It should consume less power.|D|
+|20.|Signal|Communication between the user & the robot must be efficient|W|
+|21.|Energy|Should be able travel in any field.|D|
+|22.|Assembly|Heat resistant.|D|
+|23.|Energy|Efficient ventilation must provided in the design for heating elements.|D|
+|24.|Kinematics|The device should not be fixed.|D|
+|25.|Kinematics|The drive mechanism used should be suitable for outdoor terrains.|D|
+|25.|
+|25.|
+|25.|
