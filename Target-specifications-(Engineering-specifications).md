@@ -7,5 +7,6 @@
 ###White Box
 
 ![white box](https://cloud.githubusercontent.com/assets/22175791/19837294/1ab4289a-9edd-11e6-96e7-0a729f26e99f.png)
-------|----
+
+----|----
 manikanta|pujar
