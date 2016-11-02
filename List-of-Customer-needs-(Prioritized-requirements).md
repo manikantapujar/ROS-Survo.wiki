@@ -26,6 +26,17 @@
 |23.|Energy|Efficient ventilation must provided in the design for heating elements.|D|
 |24.|Kinematics|The device should not be fixed.|D|
 |25.|Kinematics|The drive mechanism used should be suitable for outdoor terrains.|D|
-|25.|
-|25.|
-|25.|
+|26.|Production|The production should not include any repeated parts to make even more complicated.|D|
+|27.|Signal|Proper filtering of the signal sent or received should be done.|D|
+|28.|Ergonomics|It should have minimal interventions.|W|
+|29.|Assembly|Any sharp extrusions or edges must be avoided.|D|
+|30.|Assembly|Assembly should be tested for manufacturability and sustainability.|D|
+|31.|Ergonomics|Aesthetically designed and built.|W|
+|32.|Assembly|Must have sufficient ground clearance.|D|
+|33.|Safety|It should follow industrial standards of safety.|D|
+|34.|Assembly|Easy installation.|D|
+|35.|Operation|High endurance.|D|
+|36.|Assembly|Less number of parts to assemble.|D|
+|37.|Maintenance|Less maintenance.|W|
+|38.|Assembly|Assembly should contain standard parts.|W|
+|39.|Maintenance|Easy to clean and repair.|D|
