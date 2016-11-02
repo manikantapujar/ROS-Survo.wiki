@@ -10,3 +10,4 @@
 
 |SL.No.|Legend|values|
 |------|------|------|
+|01|External dimensions (LxBxH)|
