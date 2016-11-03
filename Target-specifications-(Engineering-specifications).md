@@ -19,3 +19,9 @@
 |07|Max. speed|0.2 m/s|
 |08|Power supply |24 V|
 |09|Environmental protection|IP67|
+|10|Feedback|Encoders|
+|11|Communication|Ethernet( robot continuously communicates with operator) |
+|12|It should satisfy DFM and DFA.|-|
+|13|It should pass the test for sustainability.|-|
+|14|It should follow industrial standards of safety.|-|
+|15|It should be designed following the wiring standards.|-|
