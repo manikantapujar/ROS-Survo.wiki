@@ -4,11 +4,14 @@ Conceptual design:
 
 |       |Concept1|Concept2|Concept3|
 |-------|--------|--------|--------|
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+|Power supply|Lithium ion battery|Lipo battery|Lead acid battery|
+|State estimation|GPS|Wheel encoders|A monocular camera|
+|Localization/Position sensor|Incremental wheel encoders|Incremental wheel encoders|GPS and orientation sensor(AHRS)|
+|Processor|Cubieboard4|Raspberry pi 3|Beaglebone black|
+|Microcontroller||||
+|Actuators||||
+|Data communication||||
+|Visual sensor||||
+|Locomotion||||
+|Drive mechanism||||
+|Linearization algorithm||||
