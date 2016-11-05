@@ -8,10 +8,10 @@ Conceptual design:
 |State estimation|GPS|Wheel encoders|A monocular camera|
 |Localization/Position sensor|Incremental wheel encoders|Incremental wheel encoders|GPS and orientation sensor(AHRS)|
 |Processor|Cubieboard4|Raspberry pi 3|Beaglebone black|
-|Microcontroller||||
-|Actuators||||
-|Data communication||||
-|Visual sensor||||
-|Locomotion||||
-|Drive mechanism||||
-|Linearization algorithm||||
+|Microcontroller|ATmega328p|ATmega328p|ATmega1280|
+|Actuators|Brushless motors|Brushless dc motors|DC motors|
+|Data communication|Bluetooth|Wifi|Radio transmission|
+|Visual sensor|PTZ camera|Raspberry pi 3 camera module|Circuit camera|
+|Locomotion|Wheeled|Wheeled|Quad rotor with propelling wings|
+|Drive mechanism|Rocker-bogie |Differential four wheel drive|Aerial propulsion|
+|Linearization algorithm|Kalman filter|Extended kalman filter|Extended kalman filter|
