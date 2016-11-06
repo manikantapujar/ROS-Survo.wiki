@@ -1,7 +1,7 @@
 #Manufacturing 
 
 ###Bot chassi
-Base of Robot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
+chassi of bot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
 
 ###PCB Board 
 Raw PCB board is manufactured according to what are the specification required.
