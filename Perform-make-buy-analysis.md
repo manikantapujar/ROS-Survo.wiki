@@ -1,5 +1,5 @@
 ###Bot chaise
-Robot base  is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
+Base of Robot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
 
 ###Wheels 
 Wheels are taken from market according to required dimensions, like outr diameter of wheel.
