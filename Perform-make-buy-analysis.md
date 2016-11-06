@@ -1,6 +1,6 @@
-##Manufacturing 
+#Manufacturing 
 
-###Bot chaise
+###Bot chassi
 Base of Robot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
 
 ###PCB Board 
@@ -10,7 +10,15 @@ Raw PCB board is manufactured according to what are the specification required.
 Manufactured according to dimensions of motor shaft.
 
 
-##Buying
+
+
+
+
+
+
+
+
+#Buying
 
 ###Wheels 
 Wheels are taken from market according to required dimensions, ex:like outer diameter of wheel.
