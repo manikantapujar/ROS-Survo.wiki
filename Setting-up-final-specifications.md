@@ -8,15 +8,15 @@
 |06|All terrain payload|5 kg|
 |07|Max. speed|0.2 m/s|
 |08|Power supply |24 V|
-|09|Battery Type||
-|10|Battery capacity||
+|09|Battery Type|Lipo battery|
+|10|Battery capacity|20Ah|
 |11|Charging time||
 |12|Run time||
 |13|Control modes||
 |14|Feedback|Encoders|
 |15|Drivers and API’s||
 |16|Communication|Ethernet( robot continuously communicates with operator) |
-|17|Processor Standard||
+|17|Processor Standard|Raspberry pi 3|
 |18|Processor Performance||
 |19|Operating ambient temperature||
 |20|It should satisfy DFM and DFA.|-|
