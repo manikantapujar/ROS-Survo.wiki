@@ -73,7 +73,7 @@ Quantity:1
 It is a custom designed add-on for Raspberry Pi. It attaches to Raspberry Pi by 
 way of one of the small sockets on the board upper surface. It is bought online.
 
-Cost:1662.75INR
+Cost: 2,399INR
 
 ###Range Sensor: GLM100 
 Quantity:1
