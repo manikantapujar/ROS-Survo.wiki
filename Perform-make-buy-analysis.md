@@ -1,6 +1,6 @@
 #Manufacturing 
 
-###Bot chassi
+###Bot chassis
 chassi of bot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
 
 ###PCB Board 
