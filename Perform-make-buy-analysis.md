@@ -1,10 +1,10 @@
-#Manufacturing 
+#Making
 
 ###Bot chassis
-chassi of bot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
+chassis of bot is manufactured according to required dimensions, raw material for manufacturing this is taken from market.
 
 ###PCB Board 
-Raw PCB board is manufactured according to what are the specification required.
+Raw PCB board is manufactured according to the required specification.
 
 ###Clamps
 Manufactured according to dimensions of motor shaft.
