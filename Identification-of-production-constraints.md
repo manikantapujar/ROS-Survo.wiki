@@ -3,7 +3,7 @@
 
 >2.Chassis: Foam or Steel material
 
->3.Motors: Brush-less DC motors
+>3.Motors: Brushless DC motors
 
 >4.Processor: Microprocessor
 
