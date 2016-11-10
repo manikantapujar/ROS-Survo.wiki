@@ -25,6 +25,7 @@ they are preferred over the baseline concept. In other words, concept with minim
 preferred the most. 
 
 |Sl.No.|Criteria|Baseline|Concept 1|Concept 3|
+|------|--------|--------|---------|---------|
 |1.    |Cost -2 |0       |+1       |+1       |
 |2.    |Safety -5|0      |0        |0        |
 |3.    |Ergonomics -3|0  | 0       |+1       |
