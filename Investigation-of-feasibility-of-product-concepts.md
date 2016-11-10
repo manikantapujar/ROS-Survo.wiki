@@ -17,3 +17,25 @@
 |Linearization algorithm|Kalman filter|Extended kalman filter|Extended kalman filter|
 
 
+##Pugh matrix
+
+>Considering the concept 2 as the baseline, other concepts are compared. 
+The total obtained for baseline is 0. If the total obtained is negative for other concepts, 
+they are preferred over the baseline concept. In other words, concept with minimum total is
+preferred the most. 
+
+|Sl.No.|Criteria|Baseline|Concept 1|Concept 3|
+|1.    |Cost -2 |0       |+1       |+1       |
+|2.    |Safety -5|0      |0        |0        |
+|3.    |Ergonomics -3|0  | 0       |+1       |
+|4.    |Maintenance -3|0 |+1       |+1       |
+|5.    |Efficiency  -4|0 |-1       |+1       |
+|5.    |Efficiency  -4|0 |-1       |+1       |
+
+
+
+
+##Decision matrix
+
+![decision matrix](https://cloud.githubusercontent.com/assets/22175791/20170400/0834cd8c-a752-11e6-837d-e80e480d90b6.PNG)
+
