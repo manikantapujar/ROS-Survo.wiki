@@ -31,7 +31,7 @@ preferred the most.
 |3.    |Ergonomics -3|0  | 0       |+1       |
 |4.    |Maintenance -3|0 |+1       |+1       |
 |5.    |Efficiency  -4|0 |-1       |+1       |
-|5.    |Efficiency  -4|0 |-1       |+1       |
+|6.    |Total         |0 |+1       |4        |
 
 
 
