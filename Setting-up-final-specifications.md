@@ -15,7 +15,7 @@
 |13|Control modes||
 |14|Feedback|Encoders|
 |15|Drivers and API’s||
-|16|Communication|Ethernet( robot continuously communicates with operator) |
+|16|Communication|Wi-Fi( robot continuously communicates with operator) |
 |17|Processor Standard|Raspberry pi 3|
 |18|Processor Performance||
 |19|Operating ambient temperature||
