@@ -1,4 +1,4 @@
-#Making
+#Make
 
 ###Bot chassis
 The robot chassis is manufactured according to required dimensions and raw material for this is taken from market.
@@ -21,7 +21,7 @@ According to the dimensions of the processor, controller board and drivers casin
 
 
 
-#Buying
+#Buy
 
 ###Wheels 
 Quantity:4
