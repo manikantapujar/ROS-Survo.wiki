@@ -1,4 +1,4 @@
-##Hardware development platform
+* ##Hardware development platform
 
 ###1. Actuators
 AC motors   -​Rarely used on mobile robots due to power requirements
