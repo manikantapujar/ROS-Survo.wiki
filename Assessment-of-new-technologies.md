@@ -18,6 +18,19 @@
 * No sparking and less noise
 * More torque per weight
 
+>Servo motors
+* Increased installed cost
+* Excessive current may cause partial demagnetization of motor.
+* Poor thermal performance
+
+>Stepper motors
+* Hardly it runs at higher speed
+* If not controlled properly, it can cause resonance vibration
+
+
+
+
+
 
 
 
