@@ -87,7 +87,7 @@
 
 ###Error measurement and reduction algorithm:
 
-####>Kalman filter:
+>####Kalman filter:
 This is generally used algorithm to keep track of the estimated state of 
 the system and uncertainty of the estimate.
 This measures inaccuracies and generates unknown variables using
