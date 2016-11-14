@@ -1,16 +1,16 @@
 ##Hardware development platform
 
-1. ### Actuators
->AC motors   
+### Actuators
+>####AC motors   
 * Rarely used on mobile robots due to power requirements
 * It is polarized (current cannot be reversed).
 
->DC motors
+>####DC motors
 * As it is polarized, speed variation can be accomplished
 * High starting torque
 * Quick starting, stopping, reversing and acceleration
 
->Brushless motors(BLDC)
+>####Brushless motors(BLDC)
 * Unidirectional torque
 * Increased efficiency
 * Reliability
@@ -18,12 +18,12 @@
 * No sparking and less noise
 * More torque per weight
 
->Servo motors
+>####Servo motors
 * Increased installed cost
 * Excessive current may cause partial demagnetization of motor.
 * Poor thermal performance
 
->Stepper motors
+>####Stepper motors
 * Hardly it runs at higher speed
 * If not controlled properly, it can cause resonance vibration
 
@@ -39,38 +39,39 @@
 
 ###Drive mechanism:
 
->Traction drive
+>####Traction drive
 * Complicated design to implement
 * May cause slippage.
 * High cost
 
 
->Rocker-bogie
+>####Rocker-bogie
 * Difficult to pick up speed on uneven ground
 * Can’t be used for high speed wheels.
 * Uneven suspension
 
 
->Standard four wheel drive 
+>####Standard four wheel drive 
 * Easy to implement and affordable.
 * Omni-directional drive- Complex and tricky to control
 * Not suitable for our application
 
 
->Omni-directional drive
+>####Omni-directional drive
 * Complex and tricky to control
 * Not suitable for our application
 
 
 ###Power supply:
 
->Lead acid battery- Inexpensive, rechargeable
+>####Lead acid battery
+* Inexpensive, rechargeable
 
 
->(24V) DC power supply
+>####(24V) DC power supply
 
 
->Lithium-ion (Li-ion)
+>####Lithium-ion (Li-ion)
 * High energy capacity
 * Most advanced for portable power supply
 * High current output capabilities
@@ -79,7 +80,7 @@
 * Less maintenance requirement
 
 
->Ni-Cd (Nickel-cadmium)
+>####Ni-Cd (Nickel-cadmium)
 
 
 ###Localization and mapping approach:
