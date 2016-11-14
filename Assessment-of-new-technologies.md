@@ -27,6 +27,38 @@
 * Hardly it runs at higher speed
 * If not controlled properly, it can cause resonance vibration
 
+###Wheels:
+
+> All terrain 
+* Standard wheels
+* Omni-direction wheels
+* Swedish wheels
+* Ball/ spherical wheels
+* Castor wheels
+
+
+###Wheel drive mechanism:
+
+>Traction drive
+* Complicated design to implement
+* May cause slippage.
+* High cost
+
+
+>Rocker-bogie
+* Difficult to pick up speed on uneven ground
+* Can’t be used for high speed wheels.
+* Uneven suspension
+
+
+>Standard four wheel drive 
+* Easy to implement and affordable.
+* Omni-directional drive- Complex and tricky to control
+* Not suitable for our application
+
+
+
+
 
 
 
