@@ -64,8 +64,7 @@
 
 ###Power supply:
 
->Lead acid battery
-* Inexpensive, rechargeable
+>Lead acid battery- Inexpensive, rechargeable
 
 
 >(24V) DC power supply
