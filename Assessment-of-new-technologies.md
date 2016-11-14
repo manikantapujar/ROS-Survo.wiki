@@ -82,6 +82,32 @@
 >Ni-Cd (Nickel-cadmium)
 
 
+###Localization and mapping approach:
+>ROS, Rvi 3, Gazebo (if point to point value is given)
+
+###Error measurement and reduction algorithm:
+
+>Kalman filter:
+This is generally used algorithm to keep track of the estimated state of 
+the system and uncertainty of the estimate.
+This measures inaccuracies and generates unknown variables using
+ mathematical theorems.
+(Bayesian inference, joint probability distribution)
+This can be implemented only if the system is linear.
+
+
+>Extended Kalman filter:
+This works similar to Kalman filter, but is extended to implement of 
+nonlinear systems also.
+This is the extended version of Kalman filter.
+Double exponential smoothing:
+This is a competitive alternative to KF/EKF, and is 135 times faster as it uses simple mathematical techniques.
+This is not as accurate as KF/EKF and hence is not commonly used comparatively.
+
+
+
+
+
 
 
 
