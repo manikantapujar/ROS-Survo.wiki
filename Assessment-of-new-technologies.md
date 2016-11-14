@@ -62,6 +62,27 @@
 * Not suitable for our application
 
 
+###Power supply:
+
+>Lead acid battery
+* Inexpensive, rechargeable
+
+
+>(24V) DC power supply
+
+
+>Lithium-ion (Li-ion)
+* High energy capacity
+* Most advanced for portable power supply
+* High current output capabilities
+* Lower energy density but are intrinsically non- combustible.
+* Fast and efficient charging and extended cycle life
+* Less maintenance requirement
+
+
+>Ni-Cd (Nickel-cadmium)
+
+
 
 
 
