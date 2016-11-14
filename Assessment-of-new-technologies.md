@@ -57,6 +57,11 @@
 * Not suitable for our application
 
 
+>Omni-directional drive
+* Complex and tricky to control
+* Not suitable for our application
+
+
 
 
 
