@@ -1,4 +1,4 @@
- ##Hardware development platform
+##Hardware development platform
 
 ### Actuators
 >AC motors   
