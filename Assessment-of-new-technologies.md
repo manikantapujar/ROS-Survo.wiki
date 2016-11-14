@@ -37,7 +37,7 @@
 * Castor wheels
 
 
-###Wheel drive mechanism:
+###Drive mechanism:
 
 >Traction drive
 * Complicated design to implement
