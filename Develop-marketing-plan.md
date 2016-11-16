@@ -1,0 +1,44 @@
+##Step 1: Situation analysis
+>With the advancement of technologies, the area of interest in technology in day 
+today applications is also growing correspondingly. The accessibility to modern 
+technologies has enhanced the development of it in turn. In other words, the demand 
+towards modern technology is increasing rapidly, which has led to the evolution of
+interdisciplinary science and engineering like robotics and automation.
+        >Robotics, being the current trend of technical world, has extended the 
+domain of application of technology in micro and macro levels. It has also succeeded 
+the revolutionary developments like nanorobotics, humanoids. This has made it a 
+basic need in various fields such as medicine, defense, and industry. Robots have
+been used extensively for service, surveillance, agricultural and industrial purposes. 
+This has resulted in advancement of such robots for various families and applications.
+Hence, developing the features of such robots is the need of the hour.
+       
+>Since the building higher level robots for complex application is under scope,
+ we are taking up the project to design and develop a surveillance robot for tactic
+ operations for all terrain purpose. The robot can be used to prevent the intruders 
+in the restriction areas of any fields.
+
+
+##Step 2: Describing target audience
+>* Agriculture – It is essential for large scale producers, especially commercial 
+crops, to avoid any intruders entering the field to steal the yield or destroy the 
+crops.Hence, a mobile robot with supervisory features can find its application
+here to monitor the field.
+
+
+>* Industry – Large industries may possess various procedures and processes 
+which are maintained as trade secret and entry to such areas is restricted. Also, 
+industries usually consist of dangerous zones. 
+
+>* Defense - This is the potential end user as the continuous monitoring 
+of behavior in defense environment is necessary. Any unauthorized person entering 
+the tactic operated area has to be detected. The robot continuously supervises such 
+environments in defense fields.
+
+
+>* Prisons - Supervises the area and prevents escaping of accused people and 
+any other unfavorable activities.
+ 
+>* Banks - To notify the cops or Bank supervisors if any intruder breaks the bank.
+
+>* Natural calamities - The robot serves in the subhuman conditions during natural
+calamities or similar disasters and provides the information of the area to the supervising team.  
