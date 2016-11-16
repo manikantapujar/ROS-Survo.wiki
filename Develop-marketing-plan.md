@@ -53,7 +53,7 @@ calamities or similar disasters and provides the information of the area to the 
 
 ##Step 4: SWOT analysis
 
-###Strength:
+>###Strength:
 >* Good infrastructures and resources.
 >* Scope and appreciation for the product in the location.
 >* Proper guidance and contacts.
