@@ -4,7 +4,8 @@ today applications is also growing correspondingly. The accessibility to modern
 technologies has enhanced the development of it in turn. In other words, the demand 
 towards modern technology is increasing rapidly, which has led to the evolution of
 interdisciplinary science and engineering like robotics and automation.
-        >Robotics, being the current trend of technical world, has extended the 
+
+>Robotics, being the current trend of technical world, has extended the 
 domain of application of technology in micro and macro levels. It has also succeeded 
 the revolutionary developments like nanorobotics, humanoids. This has made it a 
 basic need in various fields such as medicine, defense, and industry. Robots have
