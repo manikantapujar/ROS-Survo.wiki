@@ -53,9 +53,44 @@ calamities or similar disasters and provides the information of the area to the 
 
 ##Step 4: SWOT analysis
 
-|Strength|Opportunities|
-|--------|-------------|
-|* Good infrastructures and resources.
-* Scope and appreciation for the product in the location.
-* Proper guidance and contacts.
+###Strength:
+>* Good infrastructures and resources.
+>* Scope and appreciation for the product in the location.
+>* Proper guidance and contacts.
+
+###Opportunities:
+>* Growing demands for intelligent machines.
+>* Potential target audience
+>* Scope for modification and improvement of technologies.
+>* Compatible to changing trends.
+
+###Weakness
+>* Improper co-ordination in the team.
+>* Time constraint
+>* Limitation of financial resources
+>* Lack of expert hands
+
+###Threats
+>* Fulfilling the requirements in different types of fields and environments.
+>* Cost management for different fields and varying financial potential of the user.
+
+##Step 5: Develop the marketing communication strategies and tactics.
+>* Visit the audience at their work field and demonstrate the working of the 
+robot and prove its relevance and requirement in their fields.
+>* Fetch the attention of local inhabitants using print media and small 
+product launching event.
+>* Build proper contacts to publicize the advantages of the product.
+>* Releasing the working video of the product with its technical details in 
+frequently accessed social websites.
+
+
+##Step 6: Setting marketing budget
+>* Initial investment: 25,000 INR
+>* Final budget expected:  40,000 INR
+
+
+
+
+
+
 
