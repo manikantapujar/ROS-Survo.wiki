@@ -23,8 +23,6 @@
 
 [4. Target specifications (Engineering specifications)](Target specifications (Engineering specifications))
   
-        [1. Functional Analysis](Functional Analysis)
-
 [5. Investigation of feasibility of product concepts](Investigation of feasibility of product concepts)
 
 [6. Development of industrial design concepts](Development of industrial design concepts)
