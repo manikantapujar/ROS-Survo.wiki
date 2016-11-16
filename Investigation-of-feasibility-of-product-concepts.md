@@ -40,6 +40,6 @@ preferred the most.
 
 ![decision matrix](https://cloud.githubusercontent.com/assets/22175791/20170400/0834cd8c-a752-11e6-837d-e80e480d90b6.PNG)
 
->  In both the matrices, the concepts are rated for all the vital requisite factors to decide the best among all the designs. In both the matrices, concept 2 has least total and hence is considered to be the best design, which though compromises a little in its performance, successfully satisfies all the constraints and objectives with respect to its cost, geometry, maintenance and reliability. The components are selected based on the cost and other requirements. Hence, concept 2 is selected as the final design.
+>  In both the matrices, the concepts are rated for all the vital requisite factors to decide the best among all the designs. In both the matrices, CONCEPT 2 has least total and hence is considered to be the best design, which though compromises a little in its performance, successfully satisfies all the constraints and objectives with respect to its cost, geometry, maintenance and reliability. The components are selected based on the cost and other requirements. Hence, concept 2 is selected as the final design.
 
 
