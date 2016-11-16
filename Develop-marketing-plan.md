@@ -43,3 +43,19 @@ any other unfavorable activities.
 
 >* Natural calamities - The robot serves in the subhuman conditions during natural
 calamities or similar disasters and provides the information of the area to the supervising team.  
+
+
+##Step 3: Marketing goals
+>* The product should satisfy at least 80% of the targeted audience.
+>* The product should return 20% profit (minimum). 
+>* Achieve batch level production. 
+
+
+##Step 4: SWOT analysis
+
+|Strength|Opportunities|
+|--------|-------------|
+|* Good infrastructures and resources.
+* Scope and appreciation for the product in the location.
+* Proper guidance and contacts.
+
