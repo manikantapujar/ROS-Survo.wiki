@@ -58,19 +58,19 @@ calamities or similar disasters and provides the information of the area to the 
 >* Scope and appreciation for the product in the location.
 >* Proper guidance and contacts.
 
-###Opportunities:
+>###Opportunities:
 >* Growing demands for intelligent machines.
 >* Potential target audience
 >* Scope for modification and improvement of technologies.
 >* Compatible to changing trends.
 
-###Weakness
+>###Weakness
 >* Improper co-ordination in the team.
 >* Time constraint
 >* Limitation of financial resources
 >* Lack of expert hands
 
-###Threats
+>###Threats
 >* Fulfilling the requirements in different types of fields and environments.
 >* Cost management for different fields and varying financial potential of the user.
 
