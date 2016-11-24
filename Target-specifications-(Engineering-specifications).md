@@ -14,12 +14,19 @@
 |02|Internal storage dimensions |250 x 100 x 80mm|
 |03|Weight|20 kg or lesser|
 |04|Ground clearance|100 mm or less|
-|05|Max. speed|0.2 m/s|
-|06|Power supply |24 V|
-|07|Environmental protection|IP67|
-|08|Feedback|Optical encoders|
-|09|Communication|Wi-Fi( robot continuously communicates with operator) |
-|10|It should satisfy DFM and DFA.|-|
-|11|It should pass the test for sustainability.|-|
-|12|It should follow industrial standards of safety.|-|
-|13|It should be designed following the wiring standards.|-|
+|05|Number of wheels|2|
+|06|Motors|4|
+|07|Motor driver|2|
+|08|Motor torque|35 kg cm per motor|
+|09|Motor current per channel|20A|
+|10|Max. speed|0.2 m/s|
+|11|Power supply |24 V|
+|12|Maximum obstacle|100 mm|
+|13|Display monitor|1|
+|14|Environmental protection|IP67|
+|15|Feedback|Optical encoders|
+|16|Communication|Wi-Fi( robot continuously communicates with operator) |
+|17|It should satisfy DFM and DFA.|-|
+|18|It should pass the test for sustainability.|-|
+|19|It should follow industrial standards of safety.|-|
+|20|It should be designed following the wiring standards.|-|
