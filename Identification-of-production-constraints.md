@@ -1,13 +1,28 @@
 
->1.Wheels: 
-Wheels should be selected for all terrain application. It should be able to climb small curbs and humps (about 2-3in).
+###Time:
+>The project planning should be done within given time so that time constraint
+is not violated.It is a very important constraint as delivering the product in
+time is as important as delivering a good product. The plan may include proper
+gantt chart with assigned time extension available for each process and it has 
+to be decided in the beginning stage of the product design.
 
->2.Robot body: 
-Should be strong, compact light weight and aesthetically appealing. 
 
->3.Motors: 
-Brushless DC motors
+###Design:
+>The design should be designed to fulfill all the constraints on dimensions,weight, 
+payload and it should carry all the components in systematic order.
+It should be aesthetically, ergonomically sound.The design should be 
+checked for manufacturablity,assembly,sustainability,reliability, 
+maintainability and serviceability and satisfy provided standards.
 
->4.Processor: Microprocessor
 
->5.Covering: Plastic/ metal plate
+###Finance 
+>The project should must be planned within the budget and all components,
+materials, and processes have to be chosen without violating the constraint 
+on cost.The cost estimation should include the approximate expenditure on 
+part production, assembly and overhead.
+
+
+###Availability of components
+>Before deciding concrete design, the availability of products should be checked. Note that the available components should not violate 
+
+###5. Covering: Plastic/ metal plate
