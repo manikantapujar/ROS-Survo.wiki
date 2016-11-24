@@ -23,6 +23,7 @@ part production, assembly and overhead.
 
 
 ###Availability of components
->Before deciding concrete design, the availability of products should be checked. Note that the available components should not violate 
+>Before deciding concrete design, the availability of products should be checked. Note that the available components should not violate the constraint on the budget.If it is so, alternate component or method has to be selected.
 
-###
+###Team potential
+>It is unique and important constraint.Any project has to be selected based on the potential of the team.For example, if team is good at mechanical it may not do better in software oriented project.Also, if the team members are capable of manufacturing the components, the budget on customization and procurement can be used for other purpose. Hence, it is important to understand the skills of team members and apply constraint depending on the same.
