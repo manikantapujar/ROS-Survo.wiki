@@ -11,7 +11,4 @@
 
 >NASA’s latest martian robot, the Curiosity rover, part of the Mars Science Laboratory mission has successfully landed on the surface of Mars on the 6th of August, near the Gale Crater. The mission started on November 26, 2011 when it was launched from Cape Canaveral. It is the largest martian rover ever built by NASA, at nearly 900 kilograms, and also the well-equipped, with 17 cameras and scientific instruments on-board. In this article we present high detail artistic renderings of the rover, a few real life photos from development stages and a list of resources for further reading. All images presented here are courtesy of NASA/JPL-Caltech.
 
-###Rocker-bogie mechanism:
-
->The rocker-bogie design has no springs or stub axles for each wheel, allowing the rover to climb over obstacles, such as rocks, that are up to twice the wheel's diameter in size while keeping all six wheels on the ground. As with any suspension system, the tilt stability is limited by the height of the center of gravity. Systems using springs tend to tip more easily as the loaded side yields. Based on the center of mass, the Curiosity rover of the Mars Science Laboratory mission can withstand a tilt of at least 45 degrees in any direction without overturning, but automatic sensors limit the rover from exceeding 30-degree tilts.[5] The system is designed to be used at slow speed of around 10 centimeters per second (3.9 in/s) so as to minimize dynamic shocks and consequential damage to the vehicle when surmounting sizable obstacles.
 
