@@ -23,21 +23,23 @@
 
 >4. Display device
 
->5. Wheels with encoders
+>5. Wheels 
 
->6. Wheel Motors
+>6. Optical encoders
 
->7. Motor drivers
+>7. Motors
 
->8. Range sensor
+>8. Motor drivers
 
->9. Material for robot body
+>9. Range sensor
 
->10. Suspension systems
+>10. Material for robot body
 
->11. Power Supply
+>11. Identity tag
 
->12. Software platforms
+>12. Power Supply
+
+>13. Software platforms
 
 
 ##Processes:
