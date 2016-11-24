@@ -1,4 +1,4 @@
-###Drive mechanism:
+###Drive mechanism
 
 >####Traction drive
 * Complicated design to implement
@@ -49,12 +49,11 @@ uses simple mathematical techniques.This is not as accurate as KF/EKF and hence
 is not commonly used comparatively.
 
 
-###3D/2D sensor for mapping:
 
 
-###Localization sensor:
+###Localization and Mapping sensor
 
->####Laser Rangefinder:
+>####Laser Rangefinder
 * A laser Rangefinder operates on the time of flight principle by sending 
 a laser pulse in a narrow beam towards the object and measuring the time.
 * Due to high speed of light this technique is not appropriate for high precision
@@ -65,9 +64,9 @@ a laser pulse in a narrow beam towards the object and measuring the time.
 * In this entire scene is captured with each laser or light pulse.(LIDAR)
 
 
->Wi-Fi based localization
+>####Wi-Fi based localization
 
-###Collecting visual data: 
+###Collecting visual data
 
 >####Box camera:
 * Functions like any other camera and can be mounted for outdoor surveillance purpose.
@@ -103,10 +102,10 @@ a laser pulse in a narrow beam towards the object and measuring the time.
 * Motion detection for instant alerts of intruders.
 
 
-###Communication: 
+###Communication 
 
 >####Radio transmission:
-* They carry information wirelessly over a wide range and aside from just 
+* They carry information wireless over a wide range and aside from just 
 transmitting signals,they make global positioning system, cell phones.
 * They cannot carry a lot of data simultaneously as the frequency is too low.
 
@@ -129,7 +128,7 @@ to Peripherals (printers).
 * It can be used to transmit and receive data only over short distances(10 meters)
 
 
-##Software development platform:
+##Software development platform
 
 
 ###ROS: Robot operating system
