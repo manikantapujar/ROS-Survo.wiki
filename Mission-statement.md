@@ -9,11 +9,11 @@ The mission of our team is to establish an autonomous robotic system platform fo
 Surveillance is the most required infrastructure in various fields such as, power plants, defense, industrial complexes, construction sites, hazardous environments and many more. Hence, robotics has its scope in the field to monitor the large areas efficiently, autonomously. The purpose of the project is to serve such areas by sending continuous visual data to the supervisor and assist in intruder detection.
 
 ###Project Goals & Objectives: 
-* Design and build autonomous mobile outdoor surveillance system which keeps monitoring the industrial units.
+* Design and build autonomous outdoor surveillance system which keeps monitoring the industrial units.
 
-* It should continuously transmit the visual data to central monitoring station.
+* It should continuously roam around the premises and transmit the visual data to central monitoring station.
 
-* It should be able to detect authorized person passing by.
+* It should also be able to detect authorized person passing by.
 
 ###Primary Deliverables:
 The primary deliverable is the working prototype of an autonomous surveillance robot that can be used for outdoor application in all terrain condition.
