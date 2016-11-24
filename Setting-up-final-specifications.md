@@ -1,8 +1,7 @@
 |SL.No.|Legend|values|
 |------|------|------|
-|01|External dimensions (LxBxH)|600 x 500 x 300mm or smaller|
-|02|Internal storage dimensions |250 x 100 x 80mm|
-|03|Weight|40 kg or lesser|
+|01|External dimensions (LxBxH)|431 x 254 x 130mm|
+|03|Weight|20 kg or lesser|
 |04|Ground clearance|100 mm or less|
 |05|Max. payload|40 kg|
 |06|All terrain payload|5 kg|
