@@ -21,7 +21,8 @@
 |09|Motor current per channel|20A|
 |10|Max. speed|0.2 m/s|
 |11|Power supply |24 V|
-|12|Maximum obstacle|100 mm|
+|12|Maximum obstacle height|100 mm|
+||Battery operating time|1.5 hours|
 |13|Display monitor|1|
 |14|Environmental protection|IP67|
 |15|Feedback|Optical encoders|
