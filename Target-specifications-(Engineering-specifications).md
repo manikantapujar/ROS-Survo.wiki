@@ -22,12 +22,12 @@
 |10|Max. speed|0.2 m/s|
 |11|Power supply |24 V|
 |12|Maximum obstacle height|100 mm|
-||Battery operating time|1.5 hours|
-|13|Display monitor|1|
-|14|Environmental protection|IP67|
-|15|Feedback|Optical encoders|
-|16|Communication|Wi-Fi( robot continuously communicates with operator) |
-|17|It should satisfy DFM and DFA.|-|
-|18|It should pass the test for sustainability.|-|
-|19|It should follow industrial standards of safety.|-|
-|20|It should be designed following the wiring standards.|-|
+|13|Battery operating time|1.5 hours|
+|14|Display monitor|1|
+|15|Environmental protection|IP67|
+|16|Feedback|Optical encoders|
+|17|Communication|Wi-Fi( robot continuously communicates with operator) |
+|18|It should satisfy DFM and DFA.|-|
+|19|It should pass the test for sustainability.|-|
+|20|It should follow industrial standards of safety.|-|
+|21|It should be designed following the wiring standards.|-|
