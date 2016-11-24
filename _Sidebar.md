@@ -35,9 +35,7 @@
 [10. Assessment of production feasibility](Assessment of production feasibility)
 
 ##Phase 3
-[1. Develop plan for production options and extended
-product family if required](Develop plan for production options and extended
-product family if required)
+[1. Extended product family](Extended product family)
 
 [2. Generate alternative product architectures](Generate alternative product architectures)
 
