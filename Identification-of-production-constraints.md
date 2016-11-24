@@ -25,4 +25,4 @@ part production, assembly and overhead.
 ###Availability of components
 >Before deciding concrete design, the availability of products should be checked. Note that the available components should not violate 
 
-###5. Covering: Plastic/ metal plate
+###
