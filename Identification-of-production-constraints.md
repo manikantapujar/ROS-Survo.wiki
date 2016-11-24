@@ -9,10 +9,9 @@ to be decided in the beginning stage of the product design.
 
 ###Design:
 >The design should be designed to fulfill all the constraints on dimensions,weight, 
-payload and it should carry all the components in systematic order.
-It should be aesthetically, ergonomically sound.The design should be 
-checked for manufacturablity,assembly,sustainability,reliability, 
-maintainability and serviceability and satisfy provided standards.
+payload and it should carry all the components in systematic order.It should be aesthetically, 
+ergonomically sound.The design should be checked for manufacturablity,assembly,sustainability,
+reliability, maintainability and serviceability and satisfy provided standards.
 
 
 ###Finance 
@@ -26,4 +25,4 @@ part production, assembly and overhead.
 >Before deciding concrete design, the availability of products should be checked. Note that the available components should not violate the constraint on the budget.If it is so, alternate component or method has to be selected.
 
 ###Team potential
->It is unique and important constraint.Any project has to be selected based on the potential of the team.For example, if team is good at mechanical it may not do better in software oriented project.Also, if the team members are capable of manufacturing the components, the budget on customization and procurement can be used for other purpose. Hence, it is important to understand the skills of team members and apply constraint depending on the same.
+>It is a unique constraint.Any project has to be selected based on the potential of the team.It is important to understand the skills of team members and apply constraint depending on the same.
