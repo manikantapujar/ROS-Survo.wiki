@@ -14,7 +14,7 @@
 |02|Internal storage dimensions |250 x 100 x 80mm|
 |03|Weight|20 kg or lesser|
 |04|Ground clearance|100 mm or less|
-|05|Number of wheels|2|
+|05|Number of wheels|4|
 |06|Motors|4|
 |07|Motor driver|2|
 |08|Motor torque|35 kg cm per motor|
