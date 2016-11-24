@@ -13,7 +13,7 @@ Surveillance is the most required infrastructure in various fields such as, powe
 
 * It should continuously transmit the visual data to central monitoring station.
 
-* 
+* It should be able to detect authorized person passing by.
 
 ###Primary Deliverables:
 The primary deliverable is the working prototype of an autonomous surveillance robot that can be used for outdoor application in all terrain condition.
