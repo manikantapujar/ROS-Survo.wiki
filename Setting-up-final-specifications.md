@@ -186,6 +186,7 @@
 |----------|-----|
 |Measuring Range|0.05-100 m|
 |Accuracy|+/- 1.5 mm|
+|Measurement per battery charge|25,000| 
 
 
 
