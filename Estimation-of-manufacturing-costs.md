@@ -2,7 +2,7 @@
 |----------|--------|----|
 |Raspberry pi 3 |Robokits.co.in(http://robokits.co.in/raspberry-pi/raspberry-pi-3-model-b-64bit-quad-core-with-wifi-and-ble)|3317.50 INR|
 |PTZ Camera|-|-|
-|Power supply- Li-po battery 20Ah|||
+|Power supply- Li-po battery 20Ah|https://hobbyking.com/en_us/turnigy-2200mah-3s-20c-lipo-pack.html|685 INR|
 |Battery charger|Department||
 |Brushless DC motor|http://robokits.co.in/motors/dc-geared-motors/mega-torque-planetary-dc-geared-motor-250w-300rpm-18vdc|5400 INR|
 |Dual motor dc driver|http://robokits.co.in/motor-drives/dual-dc-motor-driver-20a|700INR|
