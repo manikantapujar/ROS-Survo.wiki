@@ -198,6 +198,15 @@
 |Charging current|500 mA|
 |Dust and splash protection|IP54|
 
+###Bluethooth Tag
+
+|Parameters|Value|
+|----------|-----|
+|Weight|9 g|
+|Dimensions|5.2 x 1.1 x 3.1 cm|
+|Battery|Lithium_cr2032|
+|life|6 Month|
+
 
 
 
