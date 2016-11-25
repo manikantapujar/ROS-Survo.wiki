@@ -63,8 +63,8 @@
 |Radxa rock Pro RK3118|ARM Cortex-A9|5v|2GB|1.6Ghz|WiFi, ethernet, Bluetooth,|GPIO, I2C, SPI, ISR.|HDMI|4|
 |Banana Pi  M2|ARM Cortex-A7|5V|1 GB|1 GHz|WiFi, ethernet,4 USB|GPIO,UART,I2C BUS,SPI BUS|HDMI, LVDS/RGB|4|
 |Banana Pi M3|ARM Cortex-A7|5V/2A|2GB|1.8 GHz|WiFi, ethernet, Bluetooth|GPIO, UART, I2C bus, I2S bus, SPI bus, PWN|HDMI, MIPI Display Serial Interface|8|
-|Orange pi plus 2|Cortex-A7|5V|2GB|600 Mhz|WiFi, ethernet,|UART|4|
-|Orange pi PC plus|ARM SoC (ARMv7)|5v|1GB|WiFi, ethernet|UART|HDMI,CVBS|2|
+|Orange pi plus 2|Cortex-A7|5V|2GB|600 Mhz|WiFi, ethernet,|UART|HDMI,CVBS|4|
+|Orange pi PC plus|ARM SoC (ARMv7)|5v|1GB|600 Mhz|WiFi,ethernet|UART|HDMI,CVBS|2|
 
 
 
