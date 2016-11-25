@@ -115,6 +115,7 @@
 |----------|-----|
 |Supply Voltage|5 V|
 |Output Voltage|5 V|
+|Max current|50 mA|
 
 
 
