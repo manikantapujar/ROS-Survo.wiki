@@ -196,6 +196,7 @@
 |Micro USB cable|USB 2.0|
 |Charging voltage|5.0 V|
 |Charging current|500 mA|
+|Dust and splash protection|IP54|
 
 
 
