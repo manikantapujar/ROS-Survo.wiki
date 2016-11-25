@@ -157,6 +157,13 @@
 |Communication|IIC|
 
 
+###Motor Driver
+* DUAL DC MOTOR DRIVER 20 A
+|Parameters|Value|
+|----------|-----|
+|Voltage|6 V-18 V|
+|Current|20 A|
+
 
 
 
