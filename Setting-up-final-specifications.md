@@ -126,6 +126,7 @@
 
 
 ###BATTERY CHARGER
+##Dynam Supermate DC6 DC Multi Function Balance Charger/Discharger 
 |Parameters|Value|
 |----------|-----|
 |Charge rate|0.1 A - 5.0 A|
