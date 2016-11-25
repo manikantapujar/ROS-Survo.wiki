@@ -164,6 +164,8 @@
 |----------|-----|
 |Voltage|6 V-18 V|
 |Current|20 A|
+|Maximum Peak Current|50 A|
+|number of motors|2|
 
 
 
