@@ -149,6 +149,7 @@
 
 ###IMU Sensor
 * GY-85  Sensor Modules 9 Axis Sensor Module
+
 |Parameters|Value|
 |----------|-----|
 |Chip|ITG3205 + ADXL345 + HMC5883L|
