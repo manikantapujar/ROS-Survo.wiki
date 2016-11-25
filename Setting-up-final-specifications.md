@@ -51,6 +51,9 @@
 |Processor list|Architecture|Power rating|Memory(RAM)|Speed|Communication|Interface|Video out|No. of cores|
 |--------------|------------|------------|-----------|-----|-------------|---------|---------|------------|
 |Raspberry pi2 Model B|ARM Cortex A7|600mA(4W)|512MB|900 MHz|Wifi, Ethernet|(40 GPIOs), CSI, DSI UART, I2c, SPI, I2S audio, 3V3, 5v, ground|HDMI, composite video (PAL and NTSC)|4|
+|Raspberry pi 3 model B|ARM Cortex-A53|800mA|(1W)|1GB|1.2 GHz|Wifi,Bluetooth low energy(BLE)|(40 GPIOs), CSI, DSI port, UART, I2c, SPI, I2S audio, 3V3, 5v, ground|HDMI and RCA|4|
+
+
 
 
 
