@@ -73,9 +73,12 @@ They are bought from the local market.
 ###PTZ Camera  
 Quantity:1
 
-###Range Sensor: GLM 100C
+###IMU Sensor(GY 85)
+GY 85 sensor is bought online
 Quantity:1
 
+###Range Sensor: GLM 100C
+Quantity:1
 Provided by the department
 
 ###Fasteners: Nut and bolts
