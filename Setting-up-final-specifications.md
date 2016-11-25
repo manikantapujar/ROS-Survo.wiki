@@ -125,6 +125,8 @@
 |MAX current capacity|500 mA|
 
 ###Battery
+* Li-Po Battery
+
 |Parameters|Value|
 |----------|-----|
 |Capacity|2200 mAh|
