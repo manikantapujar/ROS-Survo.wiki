@@ -10,4 +10,4 @@
 |Range sensor(GLM 100C)|Department|-|
 |Pneumatic wheels|SP road, Bangalore|1000INR/wheel|
 |ATmega328p micro-controller|Robokits.co.in|500INR|
-|Bluetooth Tag|http://www.amazon.in/Bluetooth-Anti-Lost-self-portrait-Recorder-Android/dp/B01B2YGBDM/ref=sr_1_1?ie=UTF8&qid=1480077148&sr=8-1&keywords=bluetooth+tag|179 INR|
+|Bluetooth Tag|(www.amazon.in)http://www.amazon.in/Bluetooth-Anti-Lost-self-portrait-Recorder-Android/dp/B01B2YGBDM/ref=sr_1_1?ie=UTF8&qid=1480077148&sr=8-1&keywords=bluetooth+tag|179 INR|
