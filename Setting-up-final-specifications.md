@@ -186,8 +186,16 @@
 |----------|-----|
 |Measuring Range|0.05-100 m|
 |Accuracy|+/- 1.5 mm|
-|Measurement per battery charge|25,000| 
-
+|Rated voltage|3.7 V|
+|Capacity|1.25 Ah|
+|Measurement per battery charge|25,000|
+|Weight|approx 0.14 Kg|
+|Dimensions|51 x 111 x 30 mm|
+|Data transfer|Measures|
+|Bluetooth®|Bluetooth® 4.0|
+|Micro USB cable|USB 2.0|
+|Charging voltage|5.0 V|
+|Charging current|500 mA|
 
 
 
