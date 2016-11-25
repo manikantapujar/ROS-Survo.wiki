@@ -185,7 +185,7 @@
 |Parameters|Value|
 |----------|-----|
 |Measuring Range|0.05-100 m|
-|Accuracy|+/- 1.5 mm|
+|Accuracy| ± 1.5 mm|
 |Rated voltage|3.7 V|
 |Capacity|1.25 Ah|
 |Measurement per battery charge|25,000|
