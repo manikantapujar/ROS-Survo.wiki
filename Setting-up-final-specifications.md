@@ -125,6 +125,15 @@
 |MAX current capacity|500 mA|
 
 
+###BATTERY CHARGER
+|Parameters|Value|
+|----------|-----|
+|Charge rate|0.1 A - 5.0 A|
+|Discharge rate|0.1 A - 1.0 A| 
+
+
+
+
 
 
 
