@@ -110,6 +110,12 @@
 |Audio/Display Output|Audio :3.5mm L+R,HDMI Video: HDMI,DSI Display PortComponent over 3.5mm|
 |Power Consumption|200mA|
 
+###ARDUINO UNO
+|Parameters|Value|
+|Supply Voltage|5 V|
+|Output Voltage|5 V|
+
+
 
 
 
