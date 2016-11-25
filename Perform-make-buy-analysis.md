@@ -59,6 +59,7 @@ Motor is taken in market according to required specifications like torque, RPM e
 
 ###Bluetooth
 Quantity:4
+
 Is bought online.
 
 
