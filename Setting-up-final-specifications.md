@@ -147,6 +147,15 @@
 |Charge/Discharge cycle|1 - 5 times|
 
 
+###IMU Sensor
+* GY-85  Sensor Modules 9 Axis Sensor Module
+|Parameters|Value|
+|----------|-----|
+|Chip|ITG3205 + ADXL345 + HMC5883L|
+|Power Supply|3-5 v|
+|Communication|IIC|
+
+
 
 
 
