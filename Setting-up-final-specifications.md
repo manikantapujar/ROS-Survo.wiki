@@ -112,6 +112,7 @@
 
 ###ARDUINO UNO
 |Parameters|Value|
+|----------|-----|
 |Supply Voltage|5 V|
 |Output Voltage|5 V|
 
