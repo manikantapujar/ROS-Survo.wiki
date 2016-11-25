@@ -3,8 +3,8 @@
 ###Bot chassis
 The robot chassis is manufactured according to required dimensions and raw material for this is taken from market.
 
-###PCB Board 
-Raw PCB board is manufactured according to the required specification.
+###Optical Encoder
+According to dimension of wheel hub, the  optical encoder is 3 D printed
 
 ###Clamps
 They are manufactured according to dimensions of motor.
@@ -34,6 +34,9 @@ Cost: 1000INR/wheel
 Quantity:1
 
 The Li-po battery 20Ah is bought online.
+
+###Battery Charger(Dynam Supermate)
+Provided by department
 
 ###Micro Controller:ATmega328p
 Quantity:1
@@ -67,15 +70,10 @@ Quantity:2
 
 They are bought from the local market.
 
-###Camera-8MP Raspberry pi camera module 
+###PTZ Camera  
 Quantity:1
 
-It is a custom designed add-on for Raspberry Pi. It attaches to Raspberry Pi by 
-way of one of the small sockets on the board upper surface. It is bought online.
-
-Cost: 2,399INR
-
-###Range Sensor: GLM100 
+###Range Sensor: GLM 100C
 Quantity:1
 
 Provided by the department
