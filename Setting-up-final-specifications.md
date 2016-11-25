@@ -54,5 +54,16 @@
 
 
 
+>As per the target specifications, from the above list of processors, Raspberry pi 3 Model B is selected since it has provision for both Wi-Fi and bluetooth communication. Comparatively, it has less power consumption.
 
+####Raspberry pi 3 Model B
+#####Model specifications:
+|---|---------------------------------------|
+|CPU|ARMv8 BCM2837 64bit Quad-Core Processor|
+|Processor Speed|1.2GHz|
+|WiFi|On-Board|
+|On-Board Bluetooth|Bluetooth Low Energy|
+|RAM|1GB|
+
+  
 
