@@ -4,9 +4,9 @@
 |PTZ Camera|-|-|
 |Power supply- Li-po battery 20Ah|https://hobbyking.com/en_us/turnigy-2200mah-3s-20c-lipo-pack.html|685 INR|
 |Battery charger|Department||
+|IMU|http://www.ebay.in/itm/141887527580?aff_source=Sok-Goog|1350 INR|
 |Brushless DC motor|http://robokits.co.in/motors/dc-geared-motors/mega-torque-planetary-dc-geared-motor-250w-300rpm-18vdc|5400 INR|
 |Dual motor dc driver|http://robokits.co.in/motor-drives/dual-dc-motor-driver-20a|700INR|
-|Range sensor|Department|-|
+|Range sensor(GLM 100C)|Department|-|
 |Pneumatic wheels|SP road, Bangalore|1000INR/wheel|
 |ATmega328p micro-controller|Robokits.co.in|500INR|
-|Rotary wheel encoder|Robokits.co.in|150 INR|
