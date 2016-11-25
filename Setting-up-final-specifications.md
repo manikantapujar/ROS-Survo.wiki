@@ -58,7 +58,9 @@
 
 ####Raspberry pi 3 Model B
 #####Model specifications:
-|---|---------------------------------------|
+
+|Parameters|Value|
+|----------|-----|
 |CPU|ARMv8 BCM2837 64bit Quad-Core Processor|
 |Processor Speed|1.2GHz|
 |WiFi|On-Board|
