@@ -180,7 +180,7 @@
 |number of motors|2|
 
 ###Sensor
-* Laser range finder
+* Laser range finder GLM 100C
 
 |Parameters|Value|
 |----------|-----|
