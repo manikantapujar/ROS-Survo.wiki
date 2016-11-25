@@ -54,6 +54,8 @@
 |Raspberry pi 3 model B|ARM Cortex-A53|800mA(1W)|1GB|1.2 GHz|Wifi,Bluetooth low energy(BLE)|(40 GPIOs), CSI, DSI port, UART, I2c, SPI, I2S audio, 3V3, 5v, ground|HDMI and RCA|4|
 |Beagleboard|ARM Cortex-A7|-|128MB|720 MHz|Serial through RS232, USB|McBSP, DSS, I²C, UART, SPI, PWM, JTAG|DVI-D,S-Video|1|
 |Beagleboard x15|ARM Cortex-A15|TBA @ 12V|2048 MiB DDRL|1.5 Ghz|Serial through RS232, USB|7x UART, LCD, GPMC, 1x SPI, 1x I²C, 1x CAN bus|HDMI LCD via Expansion|2|
+|Beaglebone Cortex-A8 + Dual PRU (200Mhz)|300–500 mA @5 V|256MB|720 Mhz|Serial through RS232, USB|4x UART, 8x PWM, LCD, GPMC, MMC1, 2x SPI, 2x I²C, A/D Converter, 2x CAN bus, 4 Timers, FTDI USB to serial, JTAG via USB|Cape add ons|2|
+
 
 
 
