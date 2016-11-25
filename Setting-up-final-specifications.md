@@ -129,7 +129,8 @@
 |Parameters|Value|
 |----------|-----|
 |Charge rate|0.1 A - 5.0 A|
-|Discharge rate|0.1 A - 1.0 A| 
+|Discharge rate|0.1 A - 1.0 A|
+|Charge/Discharge cycle|1 - 5 times|
 
 
 
