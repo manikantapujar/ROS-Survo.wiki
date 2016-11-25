@@ -124,6 +124,15 @@
 |programming software|Arduino|
 |MAX current capacity|500 mA|
 
+###Battery
+|Parameters|Value|
+|----------|-----|
+|Capacity|2200 mAh|
+|Constant Discharge|20 C|
+|Peak Discharge (10 sec)|30 C|
+
+
+
 
 ###BATTERY CHARGER
 
