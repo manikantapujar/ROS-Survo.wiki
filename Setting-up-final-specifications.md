@@ -60,6 +60,8 @@
 |Cubieboard 2|ARM® Cortex™-A7|5V/2A|1 GB|480MHz|Wifi, BT, ethernet, USB|I2C, SPI, RGB/LVDS, CSI/TS, FM-IN, ADC, CVBS, VGA, SPDIF-OUT, R-TP,|HDMI support|2|
 |Cubieboard 3|ARM® Cortex™-A7|5V/2.5A|1 GB|480MHz|Wifi+BT, ethernet, on board antenna|I2S, I2C, SPI, CVBS, LRADC x2,UART, PS2, PWM x2, TS/CSI, IRDA, LINE and FMIN, TVIN x4|HDMI, VGA|2|
 |Cubieboard4 CC-A80|ARM Cortex-A15x4|5V/4A|1 GB|1.3 GHz|WiFi, ethernet, Bluetooth,4 USB|UART x3 ,I2C x3 ,JTAG|HDMI andVGA support|8|
+|Radxa rock Pro RK3118|ARM Cortex-A9|5v|2GB|1.6Ghz|WiFi, ethernet, Bluetooth,|GPIO, I2C, SPI, ISR.|HDMI|4|
+
 
 
 
