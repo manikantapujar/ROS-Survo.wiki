@@ -119,7 +119,7 @@
 |Memory|32KB|
 |SRAM|2KB|
 |EEPROM|1KB|
-|Communication|I2C,SPI,Serial Communication|
+|Communication|I2C,SPI,Serial Communication(RX,TX)|
 |PIN|14 Digital Pin|
 |programming software|Arduino|
 |MAX current capacity|500 mA|
