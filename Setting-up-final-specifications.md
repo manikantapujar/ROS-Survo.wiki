@@ -79,10 +79,7 @@
 |Video input|CSI camera port| 
 |GPIO pins|40|
 |SD card|Micro SD|
-|Audio/Display Output|#####Audio 
-                      3.5mm L+R,HDMI   
-                     #####Video 
-                     HDMI,DSI Display PortComponent over 3.5mm|
+|Audio/Display Output|Audio :3.5mm L+R,HDMI Video: HDMI,DSI Display PortComponent over 3.5mm|
 
 |Power Consumption|200mA|
 
