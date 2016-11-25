@@ -172,12 +172,19 @@
 ###Motor Driver
 * DUAL DC MOTOR DRIVER 20 A
 
-|Parameters|Value|
-|----------|-----|
 |Voltage|6 V-18 V|
 |Current|20 A|
 |Maximum Peak Current|50 A|
 |number of motors|2|
+
+###Sensor
+* Laser range finder
+
+|Parameters|Value|
+|----------|-----|
+|Measuring Range|0.05-100 m|
+|Accuracy|+/- 1.5 mm|
+
 
 
 
