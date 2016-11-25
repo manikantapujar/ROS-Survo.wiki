@@ -62,6 +62,8 @@
 |Cubieboard4 CC-A80|ARM Cortex-A15x4|5V/4A|1 GB|1.3 GHz|WiFi, ethernet, Bluetooth,4 USB|UART x3 ,I2C x3 ,JTAG|HDMI andVGA support|8|
 |Radxa rock Pro RK3118|ARM Cortex-A9|5v|2GB|1.6Ghz|WiFi, ethernet, Bluetooth,|GPIO, I2C, SPI, ISR.|HDMI|4|
 |Banana Pi  M2|ARM Cortex-A7|5V|1 GB|1 GHz|WiFi, ethernet,4 USB|GPIO,UART,I2C BUS,SPI BUS|HDMI, LVDS/RGB|4|
+|Banana Pi M3|ARM Cortex-A7|5V/2A|2GB|1.8 GHz|WiFi, ethernet, Bluetooth|GPIO, UART, I2C bus, I2S bus, SPI bus, PWN|HDMI, MIPI Display Serial Interface|8|
+
 
 
 
