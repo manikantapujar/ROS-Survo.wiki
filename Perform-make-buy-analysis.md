@@ -57,6 +57,12 @@ Quantity:4
 
 Motor is taken in market according to required specifications like torque, RPM etc.
 
+###Bluetooth
+Quantity:4
+Is bought online.
+
+
+
 ###Motor driver: Dual DC motor driver 20A
 Quantity:2
 
