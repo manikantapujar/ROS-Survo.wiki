@@ -57,6 +57,8 @@
 |Beaglebone|Cortex-A8 + Dual PRU (200Mhz)|300–500 mA @5 V|256MB|720 Mhz|Serial through RS232, USB|4x UART, 8x PWM, LCD, GPMC, MMC1, 2x SPI, 2x I²C, A/D Converter, 2x CAN bus, 4 Timers, FTDI USB to serial, JTAG via USB|Cape add ons|2|
 |Beaglebone black|Cortex-A8 + Dual PRU (200Mhz)|210–460 mA @5 V|512MB|1GHz|Serial through RS232, USB|4x UART, 8x PWM, LCD, GPMC, MMC1, 2x SPI, 2x I²C, A/D Converter, 2x CAN bus, 4 Timers|Micro-HDMI, cape add-ons|2|
 |Cubieboard|ARM® Cortex™-A8 ARM|5V/2A|1 GB|480MHz|Wifi, ethernet, USB|I2C, SPI, RGB/LVDS, CSI/TS, FM-IN, ADC, CVBS, VGA, SPDIF-OUT, R-TP,|HDMI support|1|
+|Cubieboard 2|ARM® Cortex™-A7|5V/2A|1 GB|480MHz|Wifi, BT, ethernet, USB|I2C, SPI, RGB/LVDS, CSI/TS, FM-IN, ADC, CVBS, VGA, SPDIF-OUT, R-TP,|HDMI support|2|
+
 
 
 
