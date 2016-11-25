@@ -67,5 +67,25 @@
 |On-Board Bluetooth|Bluetooth Low Energy|
 |RAM|1GB|
 
+#####Technical specifications
+
+|Parameters|value|
+|----------|-----|
+|USB ports|4|
+|Ethernet|Onboard 10/100 Ethernet RJ45 jack|
+|Dimensions|85mm x 56mm(Roughly 3 1/2" x 2 1/4")|
+|GPU|Dual Core VideoCore IV® Multimedia Co-Processor|
+|Power|5V 2.4A via Micro USB|
+|Video input|CSI camera port| 
+|GPIO pins|40|
+|SD card|Micro SD|
+|Audio/Display Output|Audio :3.5mm L+R,HDMI         Video :HDMI,DSI Display Port
+                          Component over 3.5mm|
+
+|Power Consumption|200mA|
+
+
+
+
   
 
