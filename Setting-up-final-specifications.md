@@ -157,6 +157,7 @@
 |Communication|IIC|
 
 ###Motor
+* 24 V BRUSHLESS DC MOTOR
 
 |Parameters|Value|
 |----------|-----|
