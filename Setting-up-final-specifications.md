@@ -115,7 +115,14 @@
 |----------|-----|
 |Supply Voltage|5 V|
 |Output Voltage|5 V|
-|Max current|50 mA|
+|Max current output|50 mA|
+|Memory|32KB|
+|SRAM|2KB|
+|EEPROM|1KB|
+|Communication|I2C,SPI,Serial Communication|
+|PIN|14 Digital Pin|
+|programming software|Arduino|
+|MAX current capacity|500 mA|
 
 
 
