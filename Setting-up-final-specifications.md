@@ -156,6 +156,17 @@
 |Power Supply|3-5 v|
 |Communication|IIC|
 
+###Motor
+
+|Parameters|Value|
+|----------|-----|
+|Rated voltage|24|
+|Rated Speed|1000 RPM|
+|Rated Torque|16.05 Kg-Cm|
+|Peak Torque|40.10 Kg-Cm|
+|Peak Current|24.3 A|
+|Weight|2 Kg|
+|Length|140 mm|
 
 ###Motor Driver
 * DUAL DC MOTOR DRIVER 20 A
