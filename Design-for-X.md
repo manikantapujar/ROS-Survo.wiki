@@ -51,7 +51,8 @@ knowledge of what works by updating in-house design guidelines
 
 ### Environmental Impact Comparison
 
-![environmental impact](https://cloud.githubusercontent.com/assets/22270285/20640352/a311c010-b401-11e6-919c-58f2d40f475c.PNG)
+![environmental impact comparison](https://cloud.githubusercontent.com/assets/22270285/20640354/b4e2f3ea-b401-11e6-840a-4030fa0bc1cb.PNG)
+
 
 
 
