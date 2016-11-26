@@ -42,4 +42,16 @@ Eliminating failures saves money and is a design function (a mixture of product 
 4. Keep records of successful reliability improvements, and carry forward the 
 knowledge of what works by updating in-house design guidelines
 
+# Design for Sustainability
+
+### Environmental Impact (calculated using CML impact assessment methodology)
+
+![environmental impact](https://cloud.githubusercontent.com/assets/22270285/20640352/a311c010-b401-11e6-919c-58f2d40f475c.PNG)
+
+
+### Environmental Impact Comparison
+
+![environmental impact](https://cloud.githubusercontent.com/assets/22270285/20640352/a311c010-b401-11e6-919c-58f2d40f475c.PNG)
+
+
 
