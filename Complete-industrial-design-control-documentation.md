@@ -77,6 +77,51 @@ The software simulation is done for all the possible conditions and also default
 Emergency provisions and restoring of data is checked before final system installation.
 
 
+##Internal specification verification:
+
+##Mechanical:
+
+###Bot body:
+
+The material of the body is chosen by analyzing material graphs and is also tested by sample material to determine its load carrying capacity as per the specifications.
+
+###Wheels:
+
+The wheels are tested for multi terrain applications as per the requirements and other needs like ground clearance are measured and verified.
+
+###Fasteners:
+
+The fastened components can be manually tilted and checked to prevent the loosening and falling of the components while climbing the curbs and crossing any hurdles.
+
+
+##Electronic:
+
+###Processor (Raspberry Pi3):
+
+The capacity of the processor for the required application can be tested for all the conditions and its performance is validated.
+
+###Controller (Arduino):
+
+The motor has to be driven properly and that is the only role of the controller.
+
+###Encoder:
+
+The encoder is tested with software to generate values and compared with the desired output.
+
+###Identity sensor:
+
+It is connected to the identity module and is verified for its range of connection.
+
+###Range sensor:
+
+The mapping range is verified by simple simulation and also is tested for the delay time in processing of the mapped values.
+
+###Camera:
+
+The performance and quality of the camera is verified by testing it in required environments.
+
+
+
 
 
 
