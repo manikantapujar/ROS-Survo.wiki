@@ -24,6 +24,28 @@ The torque and speed of the system can be theoretically calculated and it is tes
 
 The material chosen should not violate the constraint on the budget and so are the components. The total billing is verified with the estimated budget.
 
+##Electronic design:
+
+###Power supply and efficiency:
+
+The power output of each active component is determined and efficiency is calculated. Also, the operating time of the battery is noted to determine its capacity.
+
+###Wire standards:
+
+The wires are connected as per the standard to maintain proper connection with all the electronic modules. The connections are cross verified with the approved standard wire diagrams.
+
+##Software:
+
+###Software compatibility:
+
+The software and codes have to be compatible with standard software platforms and operating system and is run and check for the same.
+
+
+###Quick processing:
+
+The overall processing time consumed should be less and if it is not so, the codes are enhanced for efficiency and performance and processing time is reduced iteratively to achieve better processing time.
+
+
 ###Design for excellence:
 
 The report on the design for assembly, sustainability, and manufacturability is generated and if any correction has to be made, it is done in the modeling level.
