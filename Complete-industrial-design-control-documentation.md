@@ -12,11 +12,19 @@ A 3D model is built as per the design and the original dimension of each compone
 
 To test the maximum load sustained by the robot, software analysis is done in the modeling stage providing the virtual weight. Real testing is done by loading the robot and hence the load capacity is determined.
 
-#Load:  The weight of the system is a very important constraint. The material chosen plays a vital role here. Theoretical calculations and materials guide us to choose suitable materials. But a sample material is used to estimate the weight as per the decided dimensions.
+###Load:
 
-#Speed and torque: The torque and speed of the system can be theoretically calculated and it is tested through simple hardware simulation in the component testing level.
+The weight of the system is a very important constraint. The material chosen plays a vital role here. Theoretical calculations and materials guide us to choose suitable materials. But a sample material is used to estimate the weight as per the decided dimensions.
 
-#Cost: The material chosen should not violate the constraint on the budget and so are the components. The total billing is verified with the estimated budget.
+###Speed and torque:
 
-#Design for excellence: The report on the design for assembly, sustainability, and manufacturability is generated and if any correction has to be made, it is done in the modeling level.
+The torque and speed of the system can be theoretically calculated and it is tested through simple hardware simulation in the component testing level.
+
+###Cost:
+
+The material chosen should not violate the constraint on the budget and so are the components. The total billing is verified with the estimated budget.
+
+###Design for excellence:
+
+The report on the design for assembly, sustainability, and manufacturability is generated and if any correction has to be made, it is done in the modeling level.
 
