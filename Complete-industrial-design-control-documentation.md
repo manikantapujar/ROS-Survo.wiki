@@ -51,4 +51,33 @@ The software and codes have to be compatible with standard software platforms an
 The overall processing time consumed should be less and if it is not so, the codes are enhanced for efficiency and performance and processing time is reduced iteratively to achieve better processing time.
 
 
+##Functional specification verification:
+
+###Mechanical:
+
+The robot is made to move in all terrain as per the specification and is tested with curbs and hurdles.
+It is loaded with maximum expected load and is tested for its load carrying capacity in normal and all terrain conditions. 
+The specified speed and torque are determined by hardware simulation.
+Component arrangement can be rechecked and modified for the system betterment.
+
+
+###Electronics:
+
+The pins of processor and controllers are tested for their outputs.
+The wires should be properly connected and cross verified before supplying the power.
+Adequate space has to be maintained between the components for proper ventilation and this is done by following the assembly schema.
+Functionality of each component is tested with integrated software to verify its output.
+
+
+###Software:
+
+The codes are executed and are verified for expected output.
+Proper communication between receiving and transmitting modules are tested at lower levels before installing at final level.
+The software simulation is done for all the possible conditions and also default cases have to be provided.
+Emergency provisions and restoring of data is checked before final system installation.
+
+
+
+
+
 
