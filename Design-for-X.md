@@ -1,10 +1,10 @@
-# **Design for assembly**
+# **Design for Assembly**
 
 The components are designed with ease of assembly in mind.The product contains
 fewer parts which will take less time to assemble or disassemble,thereby reducing assembly costs
 and complexity.
 
-# **Design for maintainability**
+# **Design for Maintainability**
 * Isolate defects: A direct pattern recognition of sensor readings that indicate a
   fault and an analysis of the discrepancy between the sensor readings and expected 
   values, derived from some model.
@@ -12,19 +12,19 @@ and complexity.
   replace still working parts.
 * Design uses weatherproof materials such that the product will cope with a changing
   environment.
-* The materials are choosen in such a way that it maximizes a product's useful life.
+* The materials are chosen in such a way that it maximizes a product's useful life.
 * The wires are arranged in such a way that there will be minimum noise and allow easy 
   access to internal components which will help  in troubleshooting.
 * Electronics have been isolated from the environment element by having opening of the body only where 
   there is need.
 * All the parts are held tightly at their respective positions by the respective holders.
 
-# **Design for serviceability**
+# **Design for Serviceability**
  1. Providing the user manual-
    Provides important information on ‘how to use a product’ to end-users. With proper use of a device 
    there is much less risk of bringing the device out-of-order unintentionally.						
 
-# **Design for reliability**
+# **Design for Reliability**
 
 |Components|Cause for failure|
 |----------|-----------------|
