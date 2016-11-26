@@ -10,7 +10,7 @@ and complexity.
   values, derived from some model.
 * Repairing or replacing faulty or worn-out components can be changed without having to
   replace still working parts.
-* Design uses weatherproof materials such that the product will cope up with a changed 
+* Design uses weatherproof materials such that the product will cope up with a changing
   environment.
 * The materials are opted in such a way that it maximizes a product's useful life.
 * The wires are arranged in such a way that there will be minimum noise and allow easy 
