@@ -30,5 +30,21 @@
 
 ![bolt](https://cloud.githubusercontent.com/assets/22270285/20640188/832bb7e6-b3fd-11e6-9319-c674ae63a5fa.PNG)
 
+**Base**
+
+![capture](https://cloud.githubusercontent.com/assets/22270285/20643927/d720fe12-b44b-11e6-8b42-bef519301340.PNG)
+
+**Sensor support**
+
+![sensor support](https://cloud.githubusercontent.com/assets/22270285/20643931/f326d1c2-b44b-11e6-8a9d-400a17bf4fbf.PNG)
+
+**Lid**
+
+![lid](https://cloud.githubusercontent.com/assets/22270285/20643928/e7f20b3c-b44b-11e6-8ccd-52bd2e40f35a.PNG)
+
+**Camera support**
+
+![camera support](https://cloud.githubusercontent.com/assets/22270285/20643919/b300c5a8-b44b-11e6-83c6-6a9aa9cd2631.PNG)
+
 
 
