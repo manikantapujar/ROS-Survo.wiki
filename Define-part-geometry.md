@@ -1,7 +1,3 @@
-**Bolt**
-
-![bolt](https://cloud.githubusercontent.com/assets/22270285/20640188/832bb7e6-b3fd-11e6-9319-c674ae63a5fa.PNG)
-
 **Clamp**
 
 ![clamp](https://cloud.githubusercontent.com/assets/22270285/20640208/b2d55bb4-b3fd-11e6-81b5-6282d7e2ef80.PNG)
@@ -29,4 +25,10 @@
 **Tyre**
 
 ![tyre](https://cloud.githubusercontent.com/assets/22270285/20640239/419becc8-b3fe-11e6-8659-d6db4f806a51.PNG)
+
+**Bolt**
+
+![bolt](https://cloud.githubusercontent.com/assets/22270285/20640188/832bb7e6-b3fd-11e6-9319-c674ae63a5fa.PNG)
+
+
 
