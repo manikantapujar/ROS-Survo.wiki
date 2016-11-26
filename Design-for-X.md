@@ -18,3 +18,15 @@ and complexity.
 * Electronics have been isolated from the environment element by having opening of the body only where 
   there is need.
 * All the parts are held tightly at their respective positions by the holders.
+
+# **Design for serviceability**
+# **Design for reliability**
+Eliminating failures saves money and is a design function (a mixture of product and process design). 
+## The Best Approach for fault identification
+1. Identify the causes of failure, preferably before volume production begins.  
+2. Apply this knowledge to revising the design or production process.  
+3. Check that the revision has worked.  
+4. Keep records of successful reliability improvements, and carry forward the 
+knowledge of what works by updating in-house design guidelines
+
+
