@@ -34,11 +34,11 @@
 
 **Processor**
 
-* Processor type                                   : Raspberry pi 3 Model B
+* Processor type                            : Raspberry pi 3 Model B
 * USB ports                                 : 4
 * Network                                   : 10/100 MBPS Ethernet, 802.11n Wireless LAN, Bluetooth 4.0
-* Memory                                   : 1GB
-* Video/ Audio output                  : HDMI
+* Memory                             : 1GB
+* Video/ Audio output               : HDMI
 * Number of GPIO pins               : 40
 
 
