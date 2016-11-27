@@ -13,10 +13,13 @@
 ![camera](https://cloud.githubusercontent.com/assets/22270285/20646779/80318006-b4a8-11e6-891d-2d0980752bd7.JPG)
 
 
-## Camera Support
+## Camera Support 1
 
 ![camsupport](https://cloud.githubusercontent.com/assets/22270285/20646795/14b49f06-b4a9-11e6-8298-38e842827a4c.JPG)
 
+## Camera Support 2
+
+![camera supportf](https://cloud.githubusercontent.com/assets/22270285/20646892/4f46090a-b4ab-11e6-9e6d-6b4b6ebe8173.JPG)
 
 ## Clamp
 
