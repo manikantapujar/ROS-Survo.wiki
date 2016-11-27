@@ -9,7 +9,7 @@
 
 1. [Assessment of new technologies](Assessment-of-new-technologies)
 
-1. [Identification of production constraints](Identification-of-production constraints)
+1. [Identification of production constraints](Identification-of-production-constraints)
 
 [7. Setting supply chain constraints](Setting supply chain constraints)
 
