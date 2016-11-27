@@ -16,19 +16,19 @@
 
 ![camsupport](https://cloud.githubusercontent.com/assets/22270285/20646795/14b49f06-b4a9-11e6-8298-38e842827a4c.JPG)
 
-** Manufacturing process: Lathe machining,Drilling.**
+**Manufacturing process: Lathe machining and Drilling**
 
 ## Camera Support 2
 
 ![camera supportf](https://cloud.githubusercontent.com/assets/22270285/20646892/4f46090a-b4ab-11e6-9e6d-6b4b6ebe8173.JPG)
 
-** Manufacturing process: Lathe machining,Drilling,Material cutting,Welding,Drilling,Filing,Finishing**
+**Manufacturing process: Lathe machining,Drilling,Material cutting,Welding,Drilling,Filing and Finishing**
 
 ## Clamp
 
 ![clamp](https://cloud.githubusercontent.com/assets/22270285/20646805/4ef8e5f0-b4a9-11e6-9e99-2fe7d2041fd3.JPG)
 
-** Manufacturing process: Material cutting,Bending,Drilling,Filing,Finishing**
+**Manufacturing process: Material cutting,Bending,Drilling,Filing and Finishing**
 
 ## Coupling
 
@@ -48,7 +48,7 @@
 
 ![lid](https://cloud.githubusercontent.com/assets/22270285/20646837/d63bc244-b4a9-11e6-85dc-b0e67ef0cabb.JPG)
 
- **Manufacturing process: Material cutting,Welding,Drilling,Filing,Finishing**
+ **Manufacturing process: Material cutting,Welding,Drilling,Filing and Finishing**
 
 ## Motor
 
@@ -62,7 +62,7 @@
 
 ![nob](https://cloud.githubusercontent.com/assets/22270285/20646842/0557feee-b4aa-11e6-84a1-56a8278fae8f.JPG)
 
-** Manufacturing process: Lathe machining,Finishing**
+**Manufacturing process: Lathe machining and Finishing**
 
 ## Nut
 
@@ -72,7 +72,7 @@
 
 ![sensorplane](https://cloud.githubusercontent.com/assets/22270285/20646850/2b82bb0e-b4aa-11e6-8d18-b46031025a9b.JPG)
 
- **Manufacturing process: Material cutting,Welding,Drilling,Bending,Filing,Finishing**
+ **Manufacturing process: Material cutting,Welding,Drilling,Bending,Filing and Finishing**
 
 ## Tyre
 
@@ -88,6 +88,6 @@
 
  ![sensorsupport](https://cloud.githubusercontent.com/assets/22270285/20646880/eaa1ed3e-b4aa-11e6-8e2e-16e81bea6b34.JPG)
 
-**Manufacturing process: Lathe machining,Material cutting,Welding,Drilling,Bending,Filing,Finishing**
+**Manufacturing process: Lathe machining,Material cutting,Welding,Drilling,Bending,Filing and Finishing**
 
 
