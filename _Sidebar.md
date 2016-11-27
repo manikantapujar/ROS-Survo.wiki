@@ -21,7 +21,7 @@
 [3. Identification of competitive products](Identification of competitive products)
 
 [4. Target specifications (Engineering specifications)](Target specifications (Engineering specifications))
-   
+
 [5. Investigation of feasibility of product concepts](Investigation of feasibility of product concepts)
 
 [6. Development of industrial design concepts](Development of industrial design concepts)
@@ -56,7 +56,7 @@
 
 [3. Define part geometry](Define part geometry)
 
-[4. Choose materials](Choose materials)
+[4. Choose materials](Choose-materials)
 
 [5. Assign tolerances](Assign tolerances)
 
