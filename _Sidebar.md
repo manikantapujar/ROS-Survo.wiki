@@ -26,8 +26,6 @@
 
 1. [Development of industrial design concepts](Development-of-industrial-design-concepts)
 
-1. [Build and test experimental prototypes](Build-and-test-experimental-prototypes)
-
 1. [Setting up final specifications](Setting-up-final-specifications)
 
 1. [Estimation of manufacturing costs](Estimation-of-manufacturing-costs)
@@ -60,12 +58,9 @@
 
 1. [Choose materials](Choose-materials)
 
-1. [Assign tolerances](Assign-tolerances)
-
 1. [Complete industrial design control documentation](Complete-industrial-design-control-documentation)
 
 1. [Define piece production processes](Define-piece-production-processes)
 
 1. [Define quality assurance processes](Define-quality-assurance-processes)
 
-1. [Begin procurement of tooling](Begin-procurement-of-tooling)
