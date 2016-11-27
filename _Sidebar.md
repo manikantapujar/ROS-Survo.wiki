@@ -16,13 +16,13 @@
 ## Phase 2
 1. [List of Customer needs (Prioritized requirements)](List-of-Customer-needs-(Prioritized-requirements))
 
-1. [Identification of lead users](Identification of lead users)
+1. [Identification of lead users](Identification-of-lead-users)
 
-[3. Identification of competitive products](Identification of competitive products)
+1. [Identification of competitive products](Identification-of-competitive-products)
 
-[4. Target specifications (Engineering specifications)](Target specifications (Engineering specifications))
+1. [Target specifications (Engineering specifications)](Target-specifications-(Engineering specifications))
 
-[5. Investigation of feasibility of product concepts](Investigation of feasibility of product concepts)
+1. [Investigation of feasibility of product concepts](Investigation-of-feasibility-of-product-concepts)
 
 [6. Development of industrial design concepts](Development of industrial design concepts)
 
