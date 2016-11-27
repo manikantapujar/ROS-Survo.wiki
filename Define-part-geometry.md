@@ -2,6 +2,11 @@
 
 ![camara](https://cloud.githubusercontent.com/assets/22270285/20646717/df40e732-b4a6-11e6-8895-45fe0dc5a502.PNG)
 
+**Sensor Stand**
+
+![sensorstand](https://cloud.githubusercontent.com/assets/18259392/20648247/acbf7bb8-b4c7-11e6-87ed-b2e3d9c31a54.PNG)
+
+
 **Camera support**
 
 ![camf](https://cloud.githubusercontent.com/assets/22270285/20646727/18448e8a-b4a7-11e6-9b2a-990d258b226d.PNG)
