@@ -1,52 +1,75 @@
 ## Base
 
-![base](https://cloud.githubusercontent.com/assets/22270285/20642953/aaac4048-b442-11e6-89b6-e7aa7192a115.png)
+![base](https://cloud.githubusercontent.com/assets/22270285/20646771/47612ace-b4a8-11e6-96d7-1837d527015c.JPG)
+
 
 ## Bolt
 
-![bolt](https://cloud.githubusercontent.com/assets/22270285/20643072/941f2104-b444-11e6-927d-55f646e660c9.png)
+![bolt](https://cloud.githubusercontent.com/assets/22270285/20646777/711f8216-b4a8-11e6-9d79-327c1e490b92.JPG)
+
 
 ## Camera
 
-![camera](https://cloud.githubusercontent.com/assets/22270285/20642961/c4cc1124-b442-11e6-8bc3-2e38603174e1.png)
+![camera](https://cloud.githubusercontent.com/assets/22270285/20646779/80318006-b4a8-11e6-891d-2d0980752bd7.JPG)
+
 
 ## Camera Support
 
-![camerasupport](https://cloud.githubusercontent.com/assets/22270285/20642966/e59c8032-b442-11e6-9afc-4428515d106e.png)
+![camsupport](https://cloud.githubusercontent.com/assets/22270285/20646795/14b49f06-b4a9-11e6-8298-38e842827a4c.JPG)
+
 
 ## Clamp
 
-![clamp](https://cloud.githubusercontent.com/assets/22270285/20642968/f49a50be-b442-11e6-86a7-6561efc4447f.png)
+![clamp](https://cloud.githubusercontent.com/assets/22270285/20646805/4ef8e5f0-b4a9-11e6-9e99-2fe7d2041fd3.JPG)
+
 
 ## Coupling
 
-![coupling](https://cloud.githubusercontent.com/assets/22270285/20642970/0165654a-b443-11e6-8a8d-eb82cb48711f.png)
+![coupling](https://cloud.githubusercontent.com/assets/22270285/20646808/697a32c6-b4a9-11e6-8dd7-59044e863574.JPG)
+
+##Detector
+
+![detector](https://cloud.githubusercontent.com/assets/22270285/20646813/7fc001fa-b4a9-11e6-884a-d1fc931e6f9f.JPG)
 
 ## Hub
 
-![hub](https://cloud.githubusercontent.com/assets/22270285/20642984/384b6aa0-b443-11e6-9b8e-d9465f8185af.png)
+![hub](https://cloud.githubusercontent.com/assets/22270285/20646836/bf8f4f8e-b4a9-11e6-8058-8663db2bf5e8.JPG)
 
 ## Lid
 
-![lid](https://cloud.githubusercontent.com/assets/22270285/20643018/6a925424-b443-11e6-91e9-8a8b8cf24ddf.png)
+![lid](https://cloud.githubusercontent.com/assets/22270285/20646837/d63bc244-b4a9-11e6-85dc-b0e67ef0cabb.JPG)
 
 ## Motor
 
-![motor](https://cloud.githubusercontent.com/assets/22270285/20643022/811fa214-b443-11e6-9055-45a5da4fa2a4.png)
+![motor](https://cloud.githubusercontent.com/assets/22270285/20646838/ec9018d8-b4a9-11e6-97d8-8885c354b2e9.JPG)
+
+## Camera Motor
+
+![motor small](https://cloud.githubusercontent.com/assets/22270285/20646871/aa77efa6-b4aa-11e6-9ef4-a0fb30eca949.JPG)
 
 ## Nob
 
-![nob](https://cloud.githubusercontent.com/assets/22270285/20643028/93674b48-b443-11e6-828b-1db7bdff2344.png)
+![nob](https://cloud.githubusercontent.com/assets/22270285/20646842/0557feee-b4aa-11e6-84a1-56a8278fae8f.JPG)
 
 ## Nut
 
-![nut](https://cloud.githubusercontent.com/assets/22270285/20643036/ce872a9a-b443-11e6-98a8-4ff36181bc21.png)
+![nut](https://cloud.githubusercontent.com/assets/22270285/20646847/18bfdeb6-b4aa-11e6-9b47-048ae6fea987.JPG)
 
 ## Sensorplane
 
-![sensorplane](https://cloud.githubusercontent.com/assets/22270285/20643042/e3192eea-b443-11e6-97a2-f65e7bd7232b.png)
+![sensorplane](https://cloud.githubusercontent.com/assets/22270285/20646850/2b82bb0e-b4aa-11e6-8d18-b46031025a9b.JPG)
 
 ## Tyre
 
-![tyre](https://cloud.githubusercontent.com/assets/22270285/20643044/f5be06ec-b443-11e6-9ce3-d425ca992679.png)
+![tyre](https://cloud.githubusercontent.com/assets/22270285/20646853/40d4ea04-b4aa-11e6-8765-ca291391b9d0.JPG)
+
+##Encoder
+
+![encoder](https://cloud.githubusercontent.com/assets/22270285/20646856/5eb25250-b4aa-11e6-96b2-3eae6f473a2f.JPG)
+
+##Sensor support
+
+ ![sensorsupport](https://cloud.githubusercontent.com/assets/22270285/20646880/eaa1ed3e-b4aa-11e6-8e2e-16e81bea6b34.JPG)
+
+
 
