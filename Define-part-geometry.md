@@ -2,7 +2,7 @@
 
 ![camara](https://cloud.githubusercontent.com/assets/22270285/20646717/df40e732-b4a6-11e6-8895-45fe0dc5a502.PNG)
 
-**Camf**
+**Camera support**
 
 ![camf](https://cloud.githubusercontent.com/assets/22270285/20646727/18448e8a-b4a7-11e6-9b2a-990d258b226d.PNG)
 
@@ -66,6 +66,3 @@
 **Camera support**
 
 ![camera support](https://cloud.githubusercontent.com/assets/22270285/20643919/b300c5a8-b44b-11e6-83c6-6a9aa9cd2631.PNG)
-
-
-
