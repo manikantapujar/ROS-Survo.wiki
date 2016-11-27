@@ -2,6 +2,8 @@
 
 ![base](https://cloud.githubusercontent.com/assets/22270285/20646771/47612ace-b4a8-11e6-96d7-1837d527015c.JPG)
 
+ Manufacturing process: Material cutting, Welding,Drilling,Filing,Finishing
+
 
 ## Bolt
 
@@ -17,6 +19,8 @@
 
 ![camsupport](https://cloud.githubusercontent.com/assets/22270285/20646795/14b49f06-b4a9-11e6-8298-38e842827a4c.JPG)
 
+ Manufacturing process:
+
 ## Camera Support 2
 
 ![camera supportf](https://cloud.githubusercontent.com/assets/22270285/20646892/4f46090a-b4ab-11e6-9e6d-6b4b6ebe8173.JPG)
@@ -25,15 +29,18 @@
 
 ![clamp](https://cloud.githubusercontent.com/assets/22270285/20646805/4ef8e5f0-b4a9-11e6-9e99-2fe7d2041fd3.JPG)
 
+ Manufacturing process:Material cutting,Bending ,Drilling,Filing,Finishing
 
 ## Coupling
 
 ![coupling](https://cloud.githubusercontent.com/assets/22270285/20646808/697a32c6-b4a9-11e6-8dd7-59044e863574.JPG)
 
+
 ##Detector
 
 ![detector](https://cloud.githubusercontent.com/assets/22270285/20646813/7fc001fa-b4a9-11e6-884a-d1fc931e6f9f.JPG)
 
+Manufacturing process: 3D printing
 ## Hub
 
 ![hub](https://cloud.githubusercontent.com/assets/22270285/20646836/bf8f4f8e-b4a9-11e6-8058-8663db2bf5e8.JPG)
@@ -41,6 +48,8 @@
 ## Lid
 
 ![lid](https://cloud.githubusercontent.com/assets/22270285/20646837/d63bc244-b4a9-11e6-85dc-b0e67ef0cabb.JPG)
+
+ Manufacturing process: Material cutting, Welding,Drilling,Filing,Finishing
 
 ## Motor
 
@@ -53,6 +62,7 @@
 ## Nob
 
 ![nob](https://cloud.githubusercontent.com/assets/22270285/20646842/0557feee-b4aa-11e6-84a1-56a8278fae8f.JPG)
+
 
 ## Nut
 
@@ -69,6 +79,8 @@
 ##Encoder
 
 ![encoder](https://cloud.githubusercontent.com/assets/22270285/20646856/5eb25250-b4aa-11e6-96b2-3eae6f473a2f.JPG)
+
+Manufacturing process: 3D printing
 
 ##Sensor support
 
