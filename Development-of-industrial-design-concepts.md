@@ -32,7 +32,5 @@
 
 
 
-
-
 **Design finalisation:**
 Version 5 is selected as the final design since it fulfills all the design specifications.The design is finalised considering all the requirements,cost,manufacturability and aesthetics. Version 2 and version 3 posses suspensions which is not necessary for the design application.Hence, those designs are eliminated. Among other 3 designs, version 5 satisfies all the criterias comparatively, and hence it is finalised.   
