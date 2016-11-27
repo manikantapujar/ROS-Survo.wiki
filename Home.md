@@ -65,8 +65,6 @@
 
 [7. Define piece production processes](Define piece production processes)
 
-[8. Design tooling](Design tooling)
+[8. Define quality assurance processes](Define quality assurance processes)
 
-[9. Define quality assurance processes](Define quality assurance processes)
-
-[10. Begin procurement of tooling](Begin procurement of tooling)
+[9. Begin procurement of tooling](Begin procurement of tooling)
