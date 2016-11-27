@@ -1,8 +1,8 @@
-##Forecasting techniques: 
+##Forecasting techniques:
 
 ###Possible customers divided into segments.
-
->Farmers- 
+#
+>Farmers-
  Detect any intruder who tries to steals the crops or destroy the production
 
 >Industrialist -
@@ -14,11 +14,11 @@
 >Prison cell -
  If any accused person tries to escape from the prison, it can notify the cops about it.
 
->Bank – 
+>Bank –
 Notify the cops or bank supervisors if any intruder breaks the bank during non-working time.
 
 >Natural calamities –
- Record the video where hazardous calamities occur and human intervention cannot be done. 
+ Record the video where hazardous calamities occur and human intervention cannot be done.
 
 
 ###Target audience:
@@ -26,12 +26,12 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 ####Farmers -  
 
   >A] Business – Agriculture (To detect any intruder who tries to steals the crops or destroy the production)   
- 
+
   >B] Job title – Farmer
 
   >C] Size of business – It can be huge, if farmer can afford it.
 
-  >D] Geographic location- All over the world 
+  >D] Geographic location- All over the world
 
 ####Industrialist –
 
@@ -41,7 +41,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   >C] Size of business – Large
 
- > D] Geographic location- All over the world 
+ > D] Geographic location- All over the world
 
 
 ####Defense –
@@ -52,9 +52,9 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   >C] Size of business – Large.
 
-  >D] Geographic location- All over the world 
+  >D] Geographic location- All over the world
 
-####Prison cell- 
+####Prison cell-
 
   >A] Business – Safety (If any accused person tries to escape from the prison , it can notify the cops about it.)
 
@@ -62,7 +62,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   >C] Size of business – Moderate.
 
-  >D] Geographic location- Pakistan, Afghanistan. 
+  >D] Geographic location- Pakistan, Afghanistan.
 
 ####Bank –  
 
@@ -78,7 +78,7 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 
   >A] Business – (Record the video where hazardous calamities occur and human intervention cannot be done.)
 
-  >B] Job title – service 
+  >B] Job title – service
 
   >C] Size of business – Moderate
 
@@ -96,7 +96,3 @@ Notify the cops or bank supervisors if any intruder breaks the bank during non-w
 >-We need higher end customers, as this project is initial development design. In later part we can also design it for lower end customers after optimizing the initial development design plan.
 
 >-It should provide the features and benefits that set us apart from other manufacturers.
-
-
-
-
