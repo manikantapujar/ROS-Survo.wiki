@@ -7,7 +7,7 @@
 
 **Version 2.0**
 
-![v2 0](https://cloud.githubusercontent.com/assets/22175791/20169959/401e8190-a750-11e6-9d1a-434b081b51c3.png)
+![roversolid](https://cloud.githubusercontent.com/assets/18259392/20648324/9749cc8c-b4c9-11e6-8288-f8120283eac4.JPG)
 
 
 <div class="page-break"></div>
