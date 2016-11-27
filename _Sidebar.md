@@ -5,7 +5,7 @@
 
 1. [Define market segments](Define-market-segments)
 
-[4. Product platform and architecture](Product-platform-and-architecture)
+1. [Product platform and architecture](Product-platform-and-architecture)
 
 [5. Assessment of new technologies](Assessment of new technologies)
 
