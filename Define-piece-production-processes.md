@@ -2,7 +2,7 @@
 
 ![base](https://cloud.githubusercontent.com/assets/22270285/20646771/47612ace-b4a8-11e6-96d7-1837d527015c.JPG)
 
- **Manufacturing process: cutting, Welding,Drilling,Bending,Filing,Finishing**
+ **Manufacturing process: Cutting, Welding,Drilling,Bending,Filing,Finishing**
 
 ## Bolt
 
