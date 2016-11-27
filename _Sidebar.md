@@ -11,12 +11,12 @@
 
 1. [Identification of production constraints](Identification-of-production-constraints)
 
-[7. Setting supply chain constraints](Setting supply chain constraints)
+1. [Setting supply chain constraints](Setting-supply-chain-constraints)
 
 ## Phase 2
-[1. List of Customer needs (Prioritized requirements)](List of Customer needs (Prioritized requirements))
+1. [List of Customer needs (Prioritized requirements)](List-of-Customer-needs-(Prioritized-requirements))
 
-[2. Identification of lead users](Identification of lead users)
+1. [Identification of lead users](Identification of lead users)
 
 [3. Identification of competitive products](Identification of competitive products)
 
