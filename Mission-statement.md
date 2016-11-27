@@ -24,33 +24,33 @@ We see the world were robots are the integrated part of everyday life.
 
 ## 2. The Team
 
-###Key stakeholders
+### Key stakeholders
 Sushma D.G-Team Leader
 Karthik S-SpokespersonPooja Bhat- HR Manager
 Manikanta-Chief Engineer
 Nandakumari-Chief Engineer
 
-###Primary Responsibilities:
+### Primary Responsibilities:
 Every team member should work in co-ordination. It is a responsibility of each member to confirm that every other member completely agrees before taking any decision regarding the project.
 Every team member’s opinion should be respected by the other members.
 Every member should take the responsibility for every success and failure of the team.
 All work should be distributed equally and it is the responsibility of each member to provide justice to his/her part of work.
 
-##3. Mission
+## 3. Mission
 
 
-###Planned results:
+### Planned results:
 Successful monitoring of the surrounding environment.
 Providing proper visual data to the user.
 Maintaining proper communication with the user.
 Efficient working in outdoor environment, all terrain conditions.
 Robust and cost effective prototype.
 
-###Timeliness:
+### Timeliness:
 The prototype should be ready by the expected time and hence, every phase has to be planned accordingly and followed with least tolerance. Any delay due to unavoidable circumstances has to be managed effectively so as to avoid any violation of the planned schedule.
 
-###Adherence to standard practice:
+### Adherence to standard practice:
 All the processes, equipments and implementations should be as per the standard practice, so as to maintain standard and quality of the product. Also, it makes the debugging and testing easy in every stage of the project.
 
-###Cooperation:
+### Cooperation:
 Team should work in co operation throughout to bring up a successful product.
