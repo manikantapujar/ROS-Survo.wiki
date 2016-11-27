@@ -1,6 +1,6 @@
 # Surveillance Robot
 
-##Phase 1
+**Phase 1**
 1. [Mission Statement](Mission-statement)
 
 1. [Articulation of market opportunity](Articulation-of-market-opportunity)
@@ -15,14 +15,14 @@
 
 1. [Setting supply chain constraints](Setting-supply-chain-constraints)
 
-## Phase 2
+**Phase 2**
 1. [List of Customer needs (Prioritized requirements)](List-of-Customer-needs-(Prioritized-requirements))
 
 1. [Identification of lead users](Identification-of-lead-users)
 
 1. [Identification of competitive products](Identification-of-competitive-products)
 
-1. [Target specifications (Engineering specifications)](Target-specifications-(Engineering specifications))
+1. [Target specifications (Engineering specifications)](Target-specifications-(Engineering-specifications))
 
 1. [Investigation of feasibility of product concepts](Investigation-of-feasibility-of-product-concepts)
 
@@ -36,7 +36,7 @@
 
 1. [Assessment of production feasibility](Assessment-of-production-feasibility)
 
-## Phase 3
+**Phase 3**
 1. [Extended product family](Extended-product-family)
 
 1. [Generate alternative product architectures](Generate-alternative-product-architectures)
