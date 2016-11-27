@@ -41,3 +41,5 @@
 |37.|Maintenance|Less maintenance.|W|
 |38.|Assembly|Assembly should contain standard parts.|W|
 |39.|Maintenance|Easy to clean and repair.|D|
+
+<div class="page-break"></div>
