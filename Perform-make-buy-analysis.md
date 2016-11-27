@@ -12,6 +12,10 @@ They are manufactured according to dimensions of motor.
 ###Casing for circuit
 According to the dimensions of the processor, controller board and drivers casing is made along with provisions for peripherals.
 
+###PCB circuit board
+
+Circuit is build using the components which else is required for our project
+
 
 
 
