@@ -1,43 +1,49 @@
-##Final specifications:
+## Final specifications
 
->###Size and weight:
+**Size and weight**
+
 * External dimensions (LxBxH)  : 600 x 500 x 300mm or smaller
 * Internal storage dimensions      : 250 x 100 x 80mm
 * Number of wheels                   :4
 * Weight               : 20 kg or lesser
-* Ground clearance                    : 100 mm 
+* Ground clearance     : 100 mm
 
 
->###Speed and performance:
-* Speed in rpm                            : 150 rpm
+**Speed and performance**
+
+* Speed in rpm               : 150 rpm
 * Maximum obstacle height    : 100mm
 
 
->###Battery and power system:
+**Battery and power system**
+
 * Power supply                            : 24 V
-* Battery type                            : Li-po 
+* Battery type                            : Li-po
 * Voltage                        : 24 V
 * Current                           : 20A per motor channel
 
 
 
->###Interfacing and communication
+**Interfacing and communication**
+
 * Control modes                           : Open loop motor driver commands, wheel velocity commands  
 * Feedback                                : Optical encoders
-* Drivers and API’s                      : 2-channel Motor driver 
-* Communication                         : Wi-Fi antenna( robot continuously communicates with operator) 
+* Drivers and API’s                      : 2-channel Motor driver
+* Communication                         : Wi-Fi antenna( robot continuously communicates with operator)
 
 
->###Processor
+**Processor**
+
 * Processor type                                   : Raspberry pi 3 Model B
 * USB ports                                 : 4
 * Network                                   : 10/100 MBPS Ethernet, 802.11n Wireless LAN, Bluetooth 4.0
 * Memory                                   : 1GB
-* Video/ Audio output                  : HDMI 
+* Video/ Audio output                  : HDMI
 * Number of GPIO pins               : 40
 
 
->###Environmental
+**Environmental**
+
 * Operating ambient temperature :
 * IP rating                                    : IP 67
 * It should satisfy DFM and DFA.
@@ -46,8 +52,11 @@
 * It should be designed following the wiring standards.
 
 
+<div class="page-break"></div>
 
-###Processor
+
+### Processor
+
 |Processor list|Architecture|Power rating|Memory(RAM)|Speed|Communication|Interface|Video out|No. of cores|
 |--------------|------------|------------|-----------|-----|-------------|---------|---------|------------|
 |Raspberry pi2 Model B|ARM Cortex A7|600mA(4W)|512MB|900 MHz|Wifi, Ethernet|(40 GPIOs), CSI, DSI UART, I2c, SPI, I2S audio, 3V3, 5v, ground|HDMI, composite video (PAL and NTSC)|4|
@@ -68,24 +77,14 @@
 
 
 
+As per the target specifications, from the above list of processors, Raspberry pi 3 Model B is selected since it has provision for both Wi-Fi and bluetooth communication. Comparatively, it has less power consumption.
 
 
+<div class="page-break"></div>
 
+**Raspberry pi 3 Model B**
 
-
-
-
-
-
-
-
-
-
-
->As per the target specifications, from the above list of processors, Raspberry pi 3 Model B is selected since it has provision for both Wi-Fi and bluetooth communication. Comparatively, it has less power consumption.
-
-####Raspberry pi 3 Model B
-#####Model specifications:
+***Model specifications***
 
 |Parameters|Value|
 |----------|-----|
@@ -95,7 +94,7 @@
 |On-Board Bluetooth|Bluetooth Low Energy|
 |RAM|1GB|
 
-#####Technical specifications
+***Technical specifications***
 
 |Parameters|value|
 |----------|-----|
@@ -104,27 +103,30 @@
 |Dimensions|85mm x 56mm(Roughly 3 1/2" x 2 1/4")|
 |GPU|Dual Core VideoCore IV® Multimedia Co-Processor|
 |Power|5V 2.4A via Micro USB|
-|Video input|CSI camera port| 
+|Video input|CSI camera port|
 |GPIO pins|40|
 |SD card|Micro SD|
 |Audio/Display Output|Audio :3.5mm L+R,HDMI Video: HDMI,DSI Display PortComponent over 3.5mm|
 |Power Consumption|200mA|
 
-###ARDUINO UNO
+
+<div class="page-break"></div>
+
+***ARDUINO Mega***
 |Parameters|Value|
 |----------|-----|
-|Supply Voltage|5 V|
-|Output Voltage|5 V|
-|Max current output|50 mA|
-|Memory|32KB|
-|SRAM|2KB|
-|EEPROM|1KB|
-|Communication|I2C,SPI,Serial Communication(RX,TX)|
-|PIN|14 Digital Pin|
-|programming software|Arduino|
-|MAX current capacity|500 mA|
+|Input Voltage|7-12 V|
+|Operating Voltage|5 V|
+|Flash memory|128 KB of which 4 KB used by bootloader|
+|SRAM|8 KB|
+|EEPROM|4 KB|
+|Digital I/O|54 Digital Pin|
+|Programming software|Arduino|
+|DC Current per I/O Pin|40 mA|
 
-###Battery
+
+***Battery***
+
 * Li-Po Battery
 
 |Parameters|Value|
@@ -136,9 +138,9 @@
 
 
 
-###BATTERY CHARGER
+***BATTERY CHARGER***
 
-* Dynam Supermate DC6 DC Multi Function Balance Charger/Discharger 
+* Dynam Supermate DC6 DC Multi Function Balance Charger/Discharger
 
 |Parameters|Value|
 |----------|-----|
@@ -147,7 +149,10 @@
 |Charge/Discharge cycle|1 - 5 times|
 
 
-###IMU Sensor
+<div class="page-break"></div>
+
+***IMU Sensor***
+
 * GY-85  Sensor Modules 9 Axis Sensor Module
 
 |Parameters|Value|
@@ -156,7 +161,9 @@
 |Power Supply|3-5 v|
 |Communication|IIC|
 
-###Motor
+
+***Motor***
+
 * 24 V BRUSHLESS DC MOTOR
 
 |Parameters|Value|
@@ -169,7 +176,8 @@
 |Weight|2 Kg|
 |Length|140 mm|
 
-###Motor Driver
+***Motor Driver***
+
 * DUAL DC MOTOR DRIVER 20 A
 
 |Parameters|Value|
@@ -179,7 +187,11 @@
 |Maximum Peak Current|50 A|
 |number of motors|2|
 
-###Sensor
+
+<div class="page-break"></div>
+
+***Sensor***
+
 * Laser range finder GLM 100C
 
 |Parameters|Value|
@@ -198,7 +210,7 @@
 |Charging current|500 mA|
 |Dust and splash protection|IP54|
 
-###Bluethooth Tag
+***Bluethooth Tag***
 
 |Parameters|Value|
 |----------|-----|
@@ -206,11 +218,3 @@
 |Dimensions|5.2 x 1.1 x 3.1 cm|
 |Battery|Lithium_cr2032|
 |life|6 Month|
-
-
-
-
-
-
-  
-
