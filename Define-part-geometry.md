@@ -59,10 +59,6 @@
 
 ![capture](https://cloud.githubusercontent.com/assets/22270285/20643927/d720fe12-b44b-11e6-8b42-bef519301340.PNG)
 
-**Sensor support**
-
-![sensor support](https://cloud.githubusercontent.com/assets/22270285/20643931/f326d1c2-b44b-11e6-8a9d-400a17bf4fbf.PNG)
-
 **Lid**
 
 ![lid](https://cloud.githubusercontent.com/assets/22270285/20643928/e7f20b3c-b44b-11e6-8ccd-52bd2e40f35a.PNG)
