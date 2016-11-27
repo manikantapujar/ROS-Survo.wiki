@@ -1,6 +1,6 @@
 ## Final Design
 
-![finalassembly](https://cloud.githubusercontent.com/assets/22270285/20642835/06a00234-b440-11e6-872c-fb4a167f7f1b.JPG)
+![finaldesign](https://cloud.githubusercontent.com/assets/22270285/20645762/98bbb594-b48d-11e6-8f66-8718344c3b30.JPG)
 
 ## Base
 
