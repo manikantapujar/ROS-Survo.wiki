@@ -14,7 +14,7 @@
 
 **Version 3.0**
 
-![v3 0](https://cloud.githubusercontent.com/assets/22175791/20169914/0d4312cc-a750-11e6-979a-987767b8f190.png)
+![roversolid2](https://cloud.githubusercontent.com/assets/22270328/20648373/bc95f7c6-b4ca-11e6-94ef-a8ef1068d7fe.JPG)
 
 
 <div class="page-break"></div>
