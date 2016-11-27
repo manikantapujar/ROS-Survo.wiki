@@ -97,6 +97,13 @@ Provided by the department
 Purchased according to dimensions.
 
 ###Voltage step down
+
+Bought Online 
+
+###Stepper motor
+
+Bought Online
+
  
 
 ###Other electronics Components
