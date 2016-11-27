@@ -96,12 +96,14 @@ Provided by the department
 
 Purchased according to dimensions.
 
-###Voltage step down
+###Voltage step down circuit
 
+Quantity:1
 Bought Online 
 
 ###Stepper motor
 
+Quantity:2
 Bought Online
 
  
