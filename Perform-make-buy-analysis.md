@@ -103,7 +103,7 @@ Bought Online
 
 ###Stepper motor
 
-Quantity:2 
+Quantity:2  
 Bought Online
 
  
