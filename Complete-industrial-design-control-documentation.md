@@ -1,41 +1,46 @@
-##V-Model
+## V-Model
+
 ![-v-model diagram 1](https://cloud.githubusercontent.com/assets/22175791/20639870/9e77a12a-b3f5-11e6-8a6b-66b4dd9a05d6.png)
 
-#Requirement specification verification:
-##Mechanical design:
 
-###Dimensions:
+<div class="page-break"></div>
+
+## Requirement specification verification
+
+### Mechanical design
+
+**Dimensions**
 
 A 3D model is built as per the design and the original dimension of each component in the design is taken into consideration to estimate the design size. This helps to validate the size and determine the deviation from the given constraint value. If the design is not satisfying the tolerance, it is altered or alternate design is selected. It is also important to consider the storage space required. This is verified by taking the dimension of each component and generating an assembly schema.
 
-###Payload:
+**Payload**
 
 To test the maximum load sustained by the robot, software analysis is done in the modeling stage providing the virtual weight. Real testing is done by loading the robot and hence the load capacity is determined.
 
-###Load:
+**Load**
 
 The weight of the system is a very important constraint. The material chosen plays a vital role here. Theoretical calculations and materials guide us to choose suitable materials. But a sample material is used to estimate the weight as per the decided dimensions.
 
-###Speed and torque:
+**Speed and torque**
 
 The torque and speed of the system can be theoretically calculated and it is tested through simple hardware simulation in the component testing level.
 
-###Cost:
+**Cost**
 
 The material chosen should not violate the constraint on the budget and so are the components. The total billing is verified with the estimated budget.
 
-###Design for excellence:
+**Design for excellence**
 
 The report on the design for assembly, sustainability, and manufacturability is generated and if any correction has to be made, it is done in the modeling level.
 
 
-##Electronic design:
+### Electronic design:
 
-###Power supply and efficiency:
+** Power supply and efficiency**
 
 The power output of each active component is determined and efficiency is calculated. Also, the operating time of the battery is noted to determine its capacity.
 
-###Wire standards:
+**Wire standards**
 
 The wires are connected as per the standard to maintain proper connection with all the electronic modules. The connections are cross verified with the approved standard wire diagrams.
 
@@ -56,7 +61,7 @@ The overall processing time consumed should be less and if it is not so, the cod
 ###Mechanical:
 
 The robot is made to move in all terrain as per the specification and is tested with curbs and hurdles.
-It is loaded with maximum expected load and is tested for its load carrying capacity in normal and all terrain conditions. 
+It is loaded with maximum expected load and is tested for its load carrying capacity in normal and all terrain conditions.
 The specified speed and torque are determined by hardware simulation.
 Component arrangement can be rechecked and modified for the system betterment.
 
@@ -119,10 +124,3 @@ The mapping range is verified by simple simulation and also is tested for the de
 ###Camera:
 
 The performance and quality of the camera is verified by testing it in required environments.
-
-
-
-
-
-
-

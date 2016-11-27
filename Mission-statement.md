@@ -31,7 +31,9 @@ We see the world were robots are the integrated part of everyday life.
 
 - Sushma D.G-Team Leader
 
-- Karthik S-SpokespersonPooja Bhat- HR Manager
+- Karthik S-Spokesperson
+
+- Pooja Bhat- HR Manager
 
 - Manikanta-Chief Engineer
 
