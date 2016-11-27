@@ -24,46 +24,46 @@
 
 1. [Investigation of feasibility of product concepts](Investigation-of-feasibility-of-product-concepts)
 
-[6. Development of industrial design concepts](Development of industrial design concepts)
+1. [Development of industrial design concepts](Development-of-industrial-design-concepts)
 
-[7. Build and test experimental prototypes](Build and test experimental prototypes)
+1. [Build and test experimental prototypes](Build-and-test-experimental-prototypes)
 
-[8. Setting up final specifications](Setting up final specifications)
+1. [Setting up final specifications](Setting-up-final-specifications)
 
-[9. Estimation of manufacturing costs](Estimation of manufacturing costs)
+1. [Estimation of manufacturing costs](Estimation-of-manufacturing-costs)
 
-[10. Assessment of production feasibility](Assessment of production feasibility)
+1. [Assessment of production feasibility](Assessment-of-production-feasibility)
 
-##Phase 3
-[1. Extended product family](Extended product family)
+## Phase 3
+1. [Extended product family](Extended-product-family)
 
-[2. Generate alternative product architectures](Generate alternative product architectures)
+1. [Generate alternative product architectures](Generate-alternative-product-architectures)
 
-[3. Define major subsystems and interfaces](Define major subsystems and interfaces)
+1. [Define major subsystems and interfaces](Define-major-subsystems-and-interfaces)
 
-[4. Refine industrial design](Refine industrial design)
+1. [Refine industrial design](Refine-industrial-design)
 
-[5. Identify suppliers for key components](Identify suppliers for key components)
+1. [Identify suppliers for key components](Identify-suppliers-for-key-components)
 
-[6. Perform make-buy analysis](Perform make-buy analysis)
+1. [Perform make-buy analysis](Perform-make-buy-analysis)
 
-[7. Define final assembly scheme](Define final assembly scheme)
+1. [Define final assembly scheme](Define-final-assembly-scheme)
 
-##Phase 4
-[1. Develop marketing plan](Develop marketing plan)
+## Phase 4
+1. [Develop marketing plan](Develop-marketing-plan)
 
-[2. Design for X](Design for X)
+1. [Design for X](Design-for-X)
 
-[3. Define part geometry](Define part geometry)
+1. [Define part geometry](Define-part-geometry)
 
-[4. Choose materials](Choose-materials)
+1. [Choose materials](Choose-materials)
 
-[5. Assign tolerances](Assign tolerances)
+1. [Assign tolerances](Assign-tolerances)
 
-[6. Complete industrial design control documentation](Complete industrial design control documentation)
+1. [Complete industrial design control documentation](Complete-industrial-design-control-documentation)
 
-[7. Define piece production processes](Define piece production processes)
+1. [Define piece production processes](Define-piece-production-processes)
 
-[8. Define quality assurance processes](Define quality assurance processes)
+1. [Define quality assurance processes](Define-quality-assurance-processes)
 
-[9. Begin procurement of tooling](Begin procurement of tooling)
+1. [Begin procurement of tooling](Begin-procurement-of-tooling)

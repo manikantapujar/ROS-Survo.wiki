@@ -21,6 +21,9 @@ for (var i = 0; i < links.length; i++) {
         out += String(fs.readFileSync(links[i].file))
         out += '<div class="page-break"></div><br>\n\n'
     }
+    else {
+      console.log(links[i].file);
+    }
 }
 
 fs.writeFileSync('out.md', out)
