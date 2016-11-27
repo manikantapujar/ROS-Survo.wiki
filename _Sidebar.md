@@ -1,4 +1,4 @@
-##Phase 1
+## Phase 1
 1. [Mission Statement](Mission-statement)
 
 1. [Articulation of market opportunity](Articulation-of-market-opportunity)
@@ -33,6 +33,8 @@
 1. [Estimation of manufacturing costs](Estimation-of-manufacturing-costs)
 
 1. [Assessment of production feasibility](Assessment-of-production-feasibility)
+
+<div class="page-break"></div>
 
 ## Phase 3
 1. [Extended product family](Extended-product-family)
