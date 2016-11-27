@@ -1,3 +1,24 @@
+**Camera**
+
+![camara](https://cloud.githubusercontent.com/assets/22270285/20646717/df40e732-b4a6-11e6-8895-45fe0dc5a502.PNG)
+
+**Camf**
+
+![camf](https://cloud.githubusercontent.com/assets/22270285/20646727/18448e8a-b4a7-11e6-9b2a-990d258b226d.PNG)
+
+**Detector**
+
+![detector](https://cloud.githubusercontent.com/assets/22270285/20646737/48229138-b4a7-11e6-8f41-1443e4c81fd2.PNG)
+
+
+**Encoder**
+
+![encoder](https://cloud.githubusercontent.com/assets/22270285/20646740/5e38df0e-b4a7-11e6-90aa-d58f9d5079fc.PNG)
+
+**Sensor Plane**
+
+![sensorplane](https://cloud.githubusercontent.com/assets/22270285/20646744/73a68df0-b4a7-11e6-9c27-c40a745bf6a5.PNG)
+
 **Clamp**
 
 ![clamp](https://cloud.githubusercontent.com/assets/22270285/20640208/b2d55bb4-b3fd-11e6-81b5-6282d7e2ef80.PNG)
@@ -13,6 +34,10 @@
 **Motor**
 
 ![motor](https://cloud.githubusercontent.com/assets/22270285/20640221/f94f2322-b3fd-11e6-8ef5-fb08a37e70d2.png)
+
+**Small Motor**
+
+![small motor](https://cloud.githubusercontent.com/assets/22270285/20646756/b730ffec-b4a7-11e6-9123-fcf8bf4a1b48.PNG)
 
 **Nob**
 
