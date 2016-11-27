@@ -14,7 +14,7 @@
 1. [Setting supply chain constraints](Setting-supply-chain-constraints)
 
 ## Phase 2
-1. [List of Customer needs (Prioritized requirements)](List-of-Customer-needs-Prioritized-requirements)
+1. [List of Customer needs Prioritized requirements](List-of-Customer-needs-Prioritized-requirements)
 
 1. [Identification of lead users](Identification-of-lead-users)
 
