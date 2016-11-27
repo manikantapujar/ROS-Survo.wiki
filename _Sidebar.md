@@ -7,7 +7,7 @@
 
 1. [Product platform and architecture](Product-platform-and-architecture)
 
-[5. Assessment of new technologies](Assessment of new technologies)
+1. [Assessment of new technologies](Assessment-of-new-technologies)
 
 [6. Identification of production constraints](Identification of production constraints)
 

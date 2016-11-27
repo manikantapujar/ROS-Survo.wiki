@@ -1,7 +1,7 @@
 ##Forecasting techniques:
 
 ###Possible customers divided into segments.
-#
+
 >Farmers-
  Detect any intruder who tries to steals the crops or destroy the production
 
