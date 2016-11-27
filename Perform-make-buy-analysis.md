@@ -109,6 +109,6 @@ Bought Online
  
 
 ###Other electronics Components
-Components are purchased 
+Components are purchased in local market and some are bought online 
 
 
