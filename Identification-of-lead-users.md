@@ -1,32 +1,21 @@
-	 	 	 	
-##1] Defense:
 
->-To monitor if any intruder or unauthorized person enters the in the -restricted area
+**1] Defense**
 
->-To minimize the soldier casualties in terrorist attack and wars
+- To monitor if any intruder or unauthorized person enters the in the -restricted area
 
->-Security purpose
+- To minimize the soldier casualties in terrorist attack and wars
 
->-Search and rescue purpose
+- Security purpose
 
-
-##2] Industrialist:
-
->- To keep monitoring restricted or hazardous area so that no worker enters.
->- Monitoring material storage houses for intruders.
+- Search and rescue purpose
 
 
+**2] Industrialist**
 
-##3] Researcher:
-
->For further researches on the surveillance robot, and see to that newest technology is implemented.
-
-
+- To keep monitoring restricted or hazardous area so that no worker enters.
+- Monitoring material storage houses for intruders.
 
 
+**3] Researcher**
 
-
-
-
-
-
+- For further researches on the surveillance robot, and see to that newest technology is implemented.
