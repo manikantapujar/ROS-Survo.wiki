@@ -1,9 +1,9 @@
 ##Phase 1
-[1. Mission Statement](Mission Statement)
+1. [Mission Statement](Mission-statement)
 
-[2. Articulation of market opportunity](Articulation of market opportunity)
+1. [Articulation of market opportunity](Articulation-of-market-opportunity)
 
-[3. Define market segments](Define market segments)
+1. [Define market segments](Define-market-segments)
 
 [4. Product platform and architecture](Product platform and architecture)
 
