@@ -113,6 +113,7 @@ As per the target specifications, from the above list of processors, Raspberry p
 <div class="page-break"></div>
 
 ***ARDUINO Mega***
+
 |Parameters|Value|
 |----------|-----|
 |Input Voltage|7-12 V|
