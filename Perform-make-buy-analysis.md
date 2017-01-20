@@ -86,11 +86,6 @@ It is ideal for application where two motors are required for up to 20 Amperes o
 Cost:700INR/driver
 
 
-**Clamps: U-clamps**
-
-Quantity:2
-
-They are bought from the local market.
 
 **PTZ Camera**
 
